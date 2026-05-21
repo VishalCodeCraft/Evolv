@@ -1,0 +1,376 @@
+<div class="h-full flex flex-col pt-4 pb-10">
+  
+  <!-- Title Header -->
+  <header class="flex justify-between items-center mb-6">
+    <div>
+      <div class="flex items-center gap-4 mb-2">
+        <div class="w-3 h-3 bg-red-500 rounded-full animate-pulse shadow-[0_0_10px_rgba(239,68,68,0.8)]"></div>
+        <h2 class="text-4xl font-bold text-white tracking-wider">Subnet Decryption Deck</h2>
+      </div>
+      <p class="text-evolv-muted tracking-wide font-inter">Sync neural frequencies or hijack remote security grids for creds & data.</p>
+    </div>
+    
+    <!-- HUD status -->
+    <div class="glass-panel px-6 py-3 rounded-full flex items-center gap-4 border-white/5 shadow-[0_0_15px_rgba(255,255,255,0.05)]">
+      <span class="text-evolv-muted text-[10px] uppercase tracking-widest font-mono">Sync Tier:</span>
+      <span class="text-white font-mono font-bold">Lvl {{ state.level() }}</span>
+    </div>
+  </header>
+
+  <!-- Cyberdeck Mode Tabs -->
+  <div class="flex gap-4 mb-6">
+    <button (click)="switchMode('grid')" 
+            [ngClass]="puzzleMode() === 'grid' ? 'border-red-500/50 text-red-500 bg-red-500/10 shadow-[0_0_15px_rgba(239,68,68,0.15)]' : 'border-white/10 text-white/50 hover:text-white'"
+            class="border rounded-xl px-5 py-2.5 transition-all text-xs font-bold tracking-widest uppercase cursor-pointer">
+      [ Subnet Firewall Breach ]
+    </button>
+    <button (click)="switchMode('harmonizer')" 
+            [ngClass]="puzzleMode() === 'harmonizer' ? 'border-[#00E5FF]/50 text-[#00E5FF] bg-[#00E5FF]/10 shadow-[0_0_15px_rgba(0,229,255,0.15)]' : 'border-white/10 text-white/50 hover:text-white'"
+            class="border rounded-xl px-5 py-2.5 transition-all text-xs font-bold tracking-widest uppercase cursor-pointer">
+      [ Neural Wave Harmonizer ]
+    </button>
+  </div>
+
+  <!-- Main Puzzle Panels -->
+  <div class="flex-1 grid grid-cols-12 gap-8 items-stretch">
+    
+    <!-- ================= MODE 1: SUBNET FIREWALL BREACH ================= -->
+    <ng-container *ngIf="puzzleMode() === 'grid'">
+      
+      <!-- Hacking Grid Panel -->
+      <div class="col-span-12 lg:col-span-8 glass-panel p-6 rounded-3xl relative overflow-hidden flex flex-col justify-between min-h-[480px]">
+        <div class="absolute top-0 left-0 w-full h-[2px] bg-red-500/20 shadow-[0_0_20px_rgba(239,68,68,0.8)]"></div>
+        
+        <!-- Timer HUD Header (Playing state only) -->
+        <div *ngIf="gameState() === 'playing'" class="flex justify-between items-center mb-6 border-b border-white/5 pb-4">
+          <span class="text-xs uppercase tracking-[0.2em] font-mono text-evolv-muted">
+            Next input vector: <span class="font-bold text-red-500 uppercase">{{ currentDirection() }}</span> (Idx: {{ activeIndex() }})
+          </span>
+          <div class="flex items-center gap-4">
+            <span class="text-red-500 font-mono font-bold tracking-wider animate-pulse">{{ timeLeft() }}s REMAINING</span>
+            <div class="w-px h-3 bg-white/20"></div>
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 bg-green-500 rounded-full animate-ping"></span>
+              <span class="text-xs uppercase font-mono text-green-500 tracking-wider">Hacking Stream Online</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1. Ready Screen -->
+        <div *ngIf="gameState() === 'ready'" class="flex-1 flex flex-col items-center justify-center text-center p-6 relative z-10">
+          <div class="w-20 h-20 rounded-full border border-red-500/30 flex items-center justify-center mb-6 bg-red-500/5 shadow-[0_0_30px_rgba(239,68,68,0.1)]">
+            <svg class="w-10 h-10 text-red-500 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-white mb-2 uppercase tracking-wider">Node Firewall Locked</h3>
+          <p class="text-evolv-muted font-inter text-xs max-w-md mb-8 leading-relaxed">
+            Hacking parameters dynamically synchronized to Entity Level. Decode targets simultaneously by selecting code sectors alternating rows and columns.
+          </p>
+          <button (click)="startGame()" class="bg-red-500/20 hover:bg-red-500 text-red-500 hover:text-white border border-red-500/50 rounded-xl px-8 py-4 transition-all uppercase tracking-widest text-xs font-bold shadow-[0_0_15px_rgba(239,68,68,0.15)] hover:shadow-[0_0_25px_rgba(239,68,68,0.4)] cursor-pointer">
+            [ Initialize Decryption Stream ]
+          </button>
+        </div>
+
+        <!-- 2. Playing Grid -->
+        <div *ngIf="gameState() === 'playing'" class="flex-1 flex flex-col justify-between relative z-10">
+          <!-- Hacking Matrix -->
+          <div class="flex-1 flex items-center justify-center p-4">
+            <div class="grid gap-3 max-w-[420px] w-full aspect-square" [style.grid-template-columns]="'repeat(' + gridSize + ', minmax(0, 1fr))'">
+              <div *ngFor="let row of grid(); let r = index" class="contents">
+                <div *ngFor="let cell of row; let c = index" 
+                     (click)="selectCell(cell)"
+                     [ngClass]="{
+                       'border-red-500/60 bg-red-500/10 shadow-[0_0_12px_rgba(239,68,68,0.3)] text-white': isCellHighlightable(r, c) && !cell.selected,
+                       'border-white/5 opacity-15 text-white/30 cursor-not-allowed': !isCellHighlightable(r, c) && !cell.selected,
+                       'border-white/20 bg-black/40 line-through opacity-40 text-evolv-muted cursor-not-allowed': cell.selected,
+                       'border-white/15 hover:border-red-500/40 text-white': isCellHighlightable(r, c) && !cell.selected
+                     }"
+                     class="border rounded-xl flex items-center justify-center font-mono text-base font-semibold tracking-wider cursor-pointer select-none transition-all duration-200 aspect-square">
+                  {{ cell.selected ? '--' : cell.value }}
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="mt-4 text-center">
+            <span class="text-[9px] text-red-500/60 uppercase font-mono tracking-widest animate-pulse">
+              WARNING: SELECT ACTIVE CODE IN HORIZONTAL ROW / VERTICAL COLUMN HIGHLIGHT PATTERNS
+            </span>
+          </div>
+        </div>
+
+        <!-- 3. Success Screen -->
+        <div *ngIf="gameState() === 'success'" class="flex-1 flex flex-col items-center justify-center text-center p-6 relative z-10 success-node">
+          <div class="w-20 h-20 rounded-full border border-green-500/30 flex items-center justify-center mb-6 bg-green-500/5 shadow-[0_0_30px_rgba(34,197,94,0.15)] animate-pulse">
+            <svg class="w-10 h-10 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="text-3xl font-bold text-green-400 mb-1 uppercase tracking-widest drop-shadow-[0_0_15px_rgba(34,197,94,0.4)]">Subnet Cracked</h3>
+          <p class="text-evolv-muted font-inter text-xs mb-6">Firewall layers successfully breached. Recovered nodes.</p>
+          
+          <button (click)="resetGame()" class="bg-green-500/20 hover:bg-green-500 text-green-400 hover:text-white border border-green-500/50 rounded-xl px-8 py-3.5 transition-all uppercase tracking-widest text-xs font-bold cursor-pointer">
+            [ Scan Next Sector ]
+          </button>
+        </div>
+
+        <!-- 4. Fail Screen -->
+        <div *ngIf="gameState() === 'failed'" class="flex-1 flex flex-col items-center justify-center text-center p-6 relative z-10 fail-node">
+          <div class="w-20 h-20 rounded-full border border-red-500/30 flex items-center justify-center mb-6 bg-red-500/5 shadow-[0_0_30px_rgba(239,68,68,0.15)] animate-bounce">
+            <svg class="w-10 h-10 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            </svg>
+          </div>
+          <h3 class="text-3xl font-bold text-red-500 mb-1 uppercase tracking-widest drop-shadow-[0_0_15px_rgba(239,68,68,0.4)]">Decryption Fail</h3>
+          <p class="text-evolv-muted font-inter text-xs mb-8">Access token expired or sequence buffer overload.</p>
+          <button (click)="resetGame()" class="bg-red-500/20 hover:bg-red-500 text-red-500 hover:text-white border border-red-500/50 rounded-xl px-8 py-3.5 transition-all uppercase tracking-widest text-xs font-bold cursor-pointer">
+            [ Re-init Decryptor ]
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Objectives, Buffer & Instructions -->
+      <div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+        
+        <!-- Objective sequences -->
+        <div class="glass-panel p-5 rounded-3xl border-white/5 flex flex-col">
+          <h3 class="font-semibold text-white/80 uppercase tracking-[0.2em] text-[10px] mb-3">Targets Decrypt Matrix</h3>
+          
+          <div class="flex flex-col gap-3">
+            <div *ngFor="let t of targets()" 
+                 [ngClass]="t.solved ? 'border-green-500/30 bg-green-500/5' : 'border-white/5 bg-black/20'"
+                 class="p-3 border rounded-xl relative transition-all duration-200">
+              
+              <div class="flex justify-between items-center mb-2">
+                <span [ngClass]="t.solved ? 'text-green-400' : 'text-evolv-muted'" class="text-[9px] font-mono tracking-wider font-semibold uppercase">
+                  {{ t.name }}
+                </span>
+                <span class="text-[8px] font-mono text-green-400/80 bg-green-400/5 px-2 py-0.5 rounded border border-green-500/10">
+                  +{{ t.rewardXp }} XP / +{{ t.rewardCredits }}c
+                </span>
+              </div>
+              
+              <div class="flex items-center gap-2">
+                <span *ngFor="let token of t.sequence" 
+                      [ngClass]="t.solved ? 'text-green-400 line-through opacity-60' : 'text-white'"
+                      class="px-2 py-1 rounded border border-white/10 bg-black/40 font-mono font-bold tracking-widest text-xs">
+                  {{ token }}
+                </span>
+                <span *ngIf="t.solved" class="text-[10px] text-green-400 font-mono font-bold tracking-widest ml-auto animate-pulse">SOLVED</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Buffer and Log -->
+        <div class="glass-panel p-5 rounded-3xl border-white/5 flex flex-col gap-4">
+          <div>
+            <div class="flex justify-between items-center mb-3">
+              <h3 class="font-semibold text-white/80 uppercase tracking-[0.2em] text-[10px]">Uploading Buffer</h3>
+              <span class="font-mono text-xs text-evolv-muted">{{ buffer().length }} / {{ bufferMaxSize }}</span>
+            </div>
+            
+            <div class="grid grid-cols-5 gap-2">
+              <div *ngFor="let dummy of [].constructor(bufferMaxSize); let i = index" 
+                   [ngClass]="{
+                     'border-red-500/40 bg-red-500/5 text-red-500 font-bold shadow-[0_0_8px_rgba(239,68,68,0.1)]': buffer()[i],
+                     'border-white/10 bg-black/40 text-evolv-muted/20': !buffer()[i]
+                   }"
+                   class="border rounded-xl flex items-center justify-center font-mono py-2.5 font-semibold text-sm select-none aspect-square">
+                {{ buffer()[i] || '..' }}
+              </div>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-xl bg-black/40 border border-white/5 font-mono text-[9px] leading-relaxed text-evolv-muted">
+            <span class="text-red-500 font-bold uppercase tracking-wider block mb-1">DECRYPT telemetry:</span>
+            <div *ngIf="gameState() === 'ready'">> Idle. Decryptor module online...</div>
+            <div *ngIf="gameState() === 'playing'">
+              >> Stream synchronized.<br>
+              <div *ngFor="let val of buffer()">>> Sector code lock: [{{ val }}] registered</div>
+            </div>
+            <div *ngIf="gameState() === 'success'">
+              >> LINK COMPROMISED.<br>
+              >> Credential stream extracted. Sync matrices updated.
+            </div>
+            <div *ngIf="gameState() === 'failed'">
+              >> ERROR: BUFFER DEPLETED.<br>
+              >> Hacking interface locks active. Reset deck.
+            </div>
+          </div>
+        </div>
+
+        <!-- PERMANENT HACKING MANUAL PANEL -->
+        <div class="glass-panel p-5 rounded-3xl border-red-500/20 bg-red-500/5">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span>
+            <h4 class="font-bold text-red-500 uppercase tracking-widest text-[10px]">Hacking Protocol Manual</h4>
+          </div>
+          <ul class="text-[10px] font-mono text-evolv-muted list-decimal list-inside space-y-1.5 leading-relaxed">
+            <li>Select cells from the currently highlighted row or column.</li>
+            <li>The selector path alternates between Horizontal Row (initial pick) and Vertical Column next.</li>
+            <li>Align your grid picks to matches shown under targets list.</li>
+            <li>Overlap sequences inside your Buffer (e.g., matching the end of target A to start of B) to decrypt multiple objectives simultaneously!</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </ng-container>
+
+    <!-- ================= MODE 2: NEURAL WAVE HARMONIZER ================= -->
+    <ng-container *ngIf="puzzleMode() === 'harmonizer'">
+      
+      <!-- Wave Matching Canvas Panel -->
+      <div class="col-span-12 lg:col-span-8 glass-panel p-6 rounded-3xl relative overflow-hidden flex flex-col justify-between min-h-[480px]">
+        <div class="absolute top-0 left-0 w-full h-[2px] bg-[#00E5FF]/20 shadow-[0_0_20px_rgba(0,229,255,0.8)]"></div>
+        
+        <div>
+          <!-- Header stats -->
+          <div class="flex justify-between items-center mb-4 border-b border-white/5 pb-4">
+            <span class="text-xs uppercase tracking-[0.2em] font-mono text-evolv-muted">Synaptic Calibration Bridge</span>
+            <div class="flex items-center gap-3">
+              <span class="text-xs font-mono text-evolv-muted">Alignment Status:</span>
+              <span [ngClass]="matchPercent() >= 95 ? 'text-green-400 font-bold' : 'text-[#00E5FF]'" 
+                    class="font-mono font-bold text-sm tracking-wider animate-pulse">
+                {{ matchPercent() }}% MATCH
+              </span>
+            </div>
+          </div>
+
+          <!-- Canvas container -->
+          <div class="relative w-full rounded-2xl overflow-hidden border border-white/5 bg-black/60 p-2 mb-4">
+            <canvas #tuningCanvas class="w-full h-[180px] bg-transparent block rounded-lg"></canvas>
+            
+            <!-- Success Overlay inside Canvas -->
+            <div *ngIf="harmonizerSolved()" class="absolute inset-0 bg-black/80 backdrop-blur-sm flex flex-col items-center justify-center p-6 text-center z-10">
+              <span class="w-10 h-10 rounded-full border border-green-500/20 bg-green-500/5 flex items-center justify-center mb-3 animate-pulse text-green-400 text-lg font-bold">✓</span>
+              <h4 class="text-xl font-bold text-green-400 uppercase tracking-widest drop-shadow-[0_0_10px_#00ff66]">Synaptic Lock Acquired</h4>
+              <p class="text-evolv-muted text-[10px] font-mono max-w-xs mt-1">Mental resonance waveforms aligned to optimal synchronization phase.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Commit Actions -->
+        <div class="flex flex-col items-center py-2">
+          <button (click)="commitSynapticLink()" 
+                  [disabled]="!harmonizerSolved() || harmonizerSuccessFlashed()"
+                  [ngClass]="{
+                    'border-green-500 text-green-400 hover:bg-green-500 hover:text-white cursor-pointer shadow-[0_0_15px_rgba(34,197,94,0.3)]': harmonizerSolved() && !harmonizerSuccessFlashed(),
+                    'border-white/10 text-white/20 cursor-not-allowed opacity-30': !harmonizerSolved(),
+                    'border-[#00FF66] text-[#00FF66] bg-[#00FF66]/10': harmonizerSuccessFlashed()
+                  }"
+                  class="border rounded-xl px-10 py-4 transition-all text-xs font-bold tracking-widest uppercase font-mono">
+            {{ harmonizerSuccessFlashed() ? '[ LINK COMMITTED TO CORE ]' : '[ Commit Synaptic Link ]' }}
+          </button>
+        </div>
+
+        <!-- Success Details -->
+        <div *ngIf="harmonizerSuccessFlashed()" class="mt-4 p-4 rounded-xl border border-green-500/20 bg-green-500/5 text-center text-xs font-mono text-green-400 animate-pulse">
+          >> CALIBRATION STREAM UPLOADED: +{{ state.level() >= 5 ? 400 : (state.level() >= 3 ? 250 : 150) }} XP / +{{ state.level() >= 5 ? 300 : (state.level() >= 3 ? 180 : 100) }} Credits added. Click mode tab or slide targets to restart.
+        </div>
+
+      </div>
+
+      <!-- Right Column: Tuning Sliders & Manual -->
+      <div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+        
+        <!-- Controls Matrix -->
+        <div class="glass-panel p-5 rounded-3xl border-white/5 flex flex-col gap-5">
+          <h3 class="font-semibold text-white/80 uppercase tracking-[0.2em] text-[10px]">Harmonizer Slider Matrix</h3>
+          
+          <!-- Slider 1: Base Carrier Freq -->
+          <div class="flex flex-col gap-1.5">
+            <div class="flex justify-between text-[10px] font-mono text-evolv-muted">
+              <span>BASE FREQUENCY (LOW)</span>
+              <span class="text-white font-bold">{{ playerFreq1() }} Hz</span>
+            </div>
+            <input type="range" min="1" max="8" step="1" 
+                   [ngModel]="playerFreq1()" 
+                   (ngModelChange)="playerFreq1.set($event); onSliderChange()"
+                   [disabled]="harmonizerSolved()"
+                   class="w-full accent-[#00E5FF] cursor-pointer bg-white/10 h-1 rounded-lg" />
+          </div>
+
+          <!-- Slider 2: Base Carrier Amp -->
+          <div class="flex flex-col gap-1.5">
+            <div class="flex justify-between text-[10px] font-mono text-evolv-muted">
+              <span>BASE AMPLITUDE</span>
+              <span class="text-white font-bold">{{ (playerAmp1() * 100).toFixed(0) }}%</span>
+            </div>
+            <input type="range" min="0.1" max="1.0" step="0.1" 
+                   [ngModel]="playerAmp1()" 
+                   (ngModelChange)="playerAmp1.set($event); onSliderChange()"
+                   [disabled]="harmonizerSolved()"
+                   class="w-full accent-[#00E5FF] cursor-pointer bg-white/10 h-1 rounded-lg" />
+          </div>
+
+          <!-- Slider 3: Harmonic Freq (Enabled at lvl 3+) -->
+          <div class="flex flex-col gap-1.5" [ngClass]="{'opacity-30 pointer-events-none': state.level() < 3}">
+            <div class="flex justify-between text-[10px] font-mono text-evolv-muted">
+              <span>HARMONIC FREQ (HIGH) {{ state.level() < 3 ? '[LOCKED TIER 3]' : '' }}</span>
+              <span class="text-white font-bold">{{ playerFreq2() }} Hz</span>
+            </div>
+            <input type="range" min="6" max="18" step="1" 
+                   [ngModel]="playerFreq2()" 
+                   (ngModelChange)="playerFreq2.set($event); onSliderChange()"
+                   [disabled]="harmonizerSolved() || state.level() < 3"
+                   class="w-full accent-[#00E5FF] cursor-pointer bg-white/10 h-1 rounded-lg" />
+          </div>
+
+          <!-- Slider 4: Harmonic Amp (Enabled at lvl 3+) -->
+          <div class="flex flex-col gap-1.5" [ngClass]="{'opacity-30 pointer-events-none': state.level() < 3}">
+            <div class="flex justify-between text-[10px] font-mono text-evolv-muted">
+              <span>HARMONIC AMPLITUDE</span>
+              <span class="text-white font-bold">{{ (playerAmp2() * 100).toFixed(0) }}%</span>
+            </div>
+            <input type="range" min="0.0" max="0.5" step="0.05" 
+                   [ngModel]="playerAmp2()" 
+                   (ngModelChange)="playerAmp2.set($event); onSliderChange()"
+                   [disabled]="harmonizerSolved() || state.level() < 3"
+                   class="w-full accent-[#00E5FF] cursor-pointer bg-white/10 h-1 rounded-lg" />
+          </div>
+
+          <!-- Slider 5: Phase Offset (Enabled at lvl 5+) -->
+          <div class="flex flex-col gap-1.5" [ngClass]="{'opacity-30 pointer-events-none': state.level() < 5}">
+            <div class="flex justify-between text-[10px] font-mono text-evolv-muted">
+              <span>PHASE DRIFT SHIFT {{ state.level() < 5 ? '[LOCKED TIER 5]' : '' }}</span>
+              <span class="text-white font-bold">{{ (playerPhase() / Math.PI).toFixed(2) }} π</span>
+            </div>
+            <input type="range" min="0" max="3.14" step="0.314" 
+                   [ngModel]="playerPhase()" 
+                   (ngModelChange)="playerPhase.set($event); onSliderChange()"
+                   [disabled]="harmonizerSolved() || state.level() < 5"
+                   class="w-full accent-[#00E5FF] cursor-pointer bg-white/10 h-1 rounded-lg" />
+          </div>
+
+          <div *ngIf="harmonizerSolved()" class="text-center">
+            <button (click)="switchMode('harmonizer')" class="text-[10px] font-mono text-[#00E5FF] hover:underline cursor-pointer">
+              [ Re-generate Target Pattern ]
+            </button>
+          </div>
+        </div>
+
+        <!-- PERMANENT HARMONIZER MANUAL PANEL -->
+        <div class="glass-panel p-5 rounded-3xl border-[#00E5FF]/20 bg-[#00E5FF]/5">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#00E5FF] animate-pulse"></span>
+            <h4 class="font-bold text-[#00E5FF] uppercase tracking-widest text-[10px]">Calibration Protocol</h4>
+          </div>
+          <ul class="text-[10px] font-mono text-evolv-muted list-decimal list-inside space-y-1.5 leading-relaxed">
+            <li>Adjust sliders to align the solid cyan wave with the dashed orange target pattern.</li>
+            <li>Base sliders control the macro sine curve carrier wavelength.</li>
+            <li>Harmonic sliders control the micro ripple frequency layers (Unlocked at Sync Level 3).</li>
+            <li>Phase drift shifts the wave horizontally (Unlocked at Sync Level 5).</li>
+            <li>Align shapes to at least 95% threshold to lock synaptic link.</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </ng-container>
+
+  </div>
+</div>

@@ -1,0 +1,2192 @@
+[
+  {
+    "word": "CLASS",
+    "hint": "A blueprint or template for creating objects in OOP.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "OBJECT",
+    "hint": "An instance of a class containing state and behavior.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "METHOD",
+    "hint": "A function declared inside a class representing an action.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "VARIABLE",
+    "hint": "A storage location paired with an associated symbolic name.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "FUNCTION",
+    "hint": "A reusable block of code that performs a specific task.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DELEGATE",
+    "hint": "A type that represents references to methods with a particular parameter list.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "INTERFACE",
+    "hint": "A contract outlining method definitions that classes must implement.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ABSTRACT",
+    "hint": "A class modifier indicating that it is missing implementation and cannot be instantiated.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "POLYMORPHISM",
+    "hint": "The OOP ability of different classes to be treated as parent classes.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "INHERITANCE",
+    "hint": "The OOP mechanism where a subclass derives attributes from a base class.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ENCAPSULATION",
+    "hint": "The practice of hiding internal object states and requiring all interaction through methods.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ASYNC",
+    "hint": "A C# modifier to execute code asynchronously without blocking threads.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "AWAIT",
+    "hint": "Suspends the evaluation of the enclosing async method until the active task completes.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "THREAD",
+    "hint": "The smallest unit of execution within a running OS process.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "PROCESS",
+    "hint": "An active instance of a computer program that is being executed by the OS.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "GARBAGE",
+    "hint": "The automatic memory management system that reclaims unused object allocations.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "COMPILER",
+    "hint": "A tool that translates source code into machine or intermediate language.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "LINKER",
+    "hint": "A utility that combines object files into a single executable or library.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ASSEMBLY",
+    "hint": "A compiled code library containing metadata and IL instructions in .NET.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "NAMESPACE",
+    "hint": "A logical container used to organize classes and prevent naming collisions.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "STRUCT",
+    "hint": "A value type representation typically used for small utility structures.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ENUM",
+    "hint": "A distinct value type consisting of a set of named constants.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "RECORD",
+    "hint": "A class or struct modifier that provides built-in formatting for value-based equality.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "GENERIC",
+    "hint": "Allows defining classes and methods with placeholders for type safety.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ARRAY",
+    "hint": "A collection of variables of the same type stored in contiguous memory.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "POINTER",
+    "hint": "A variable that holds the raw memory address of another variable.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "REFERENCE",
+    "hint": "An alias or indirect pointer to an object instance in managed memory.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "CASTING",
+    "hint": "The process of converting a variable from one data type to another.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "EXCEPTION",
+    "hint": "An event or error that disrupts the normal execution flow of an application.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "THROW",
+    "hint": "An instruction used to signal the occurrence of an exception event.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "CATCH",
+    "hint": "A block of code designed to handle exceptions thrown in the preceding try block.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "FINALLY",
+    "hint": "A block that always runs after a try/catch block to clean up resources.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "LOGGING",
+    "hint": "The process of writing system execution details to files or consoles.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DEBUGGER",
+    "hint": "A developer utility used to inspect variables and step through running code.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "BREAKPOINT",
+    "hint": "An intentional stopping marker set inside code for debugging inspection.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "PROFILER",
+    "hint": "A tool used to measure application memory usage and CPU cycles.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "OPTIMIZATION",
+    "hint": "The process of modifying code to make it execute more efficiently.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "COMPRESSION",
+    "hint": "Reducing the size of data files to optimize bandwidth or storage space.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "SERIALIZE",
+    "hint": "The process of converting an object into a stream of bytes for storage.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DESERIALIZE",
+    "hint": "Reconstructing an object from a serialized stream of bytes.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "JSON",
+    "hint": "A lightweight, text-based data interchange format popular in web APIs.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "XML",
+    "hint": "A markup language defining rules for encoding documents in human-readable forms.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "HTML",
+    "hint": "The standard markup language used to structure web browser pages.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "CSS",
+    "hint": "A stylesheet language describing the visual presentation of HTML elements.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "JAVASCRIPT",
+    "hint": "The high-level scripting language powering client-side web interactions.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ANGULAR",
+    "hint": "A comprehensive web application framework built on TypeScript by Google.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "REACT",
+    "hint": "A declarative UI library developed by Meta for component rendering.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "VUE",
+    "hint": "A progressive JavaScript framework used for building user interfaces.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "TYPESCRIPT",
+    "hint": "A typed superset of JavaScript compiling down to plain scripting files.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DOTNET",
+    "hint": "A cross-platform software development framework created by Microsoft.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "NUGET",
+    "hint": "The standard package manager client ecosystem for all .NET libraries.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "PACKAGE",
+    "hint": "A bundled archive containing compiled libraries and associated metadata.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DEPENDENCY",
+    "hint": "An external library or module that a program relies upon to run.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "INJECTION",
+    "hint": "A design pattern where dependencies are passed into objects at runtime.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "MIDDLEWARE",
+    "hint": "Software components assembled into an application pipeline to handle requests.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ROUTING",
+    "hint": "The system of matching incoming request URLs to controller execution paths.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "CONTROLLER",
+    "hint": "The component responsible for parsing requests and sending views in MVC.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "API",
+    "hint": "A set of protocols outlining how software applications communicate.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "REST",
+    "hint": "An architectural style for designing networked web APIs using HTTP verbs.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "GRAPHQL",
+    "hint": "A query language for APIs allowing clients to request specific datasets.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "GRPC",
+    "hint": "A high-performance RPC framework using HTTP/2 and Protocol Buffers.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "SOCKET",
+    "hint": "An endpoint connection for two-way communication over IP networks.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DATABASE",
+    "hint": "A structured bank storing user profiles and somatic logs.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "QUERY",
+    "hint": "An inquiry request sent to retrieve or manipulate database entries.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "SQL",
+    "hint": "The standard relational database query language.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "NOSQL",
+    "hint": "A non-relational database structure optimized for flexible document graphs.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "INDEX",
+    "hint": "A database structure designed to speed up search retrieval queries.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "TRANSACTION",
+    "hint": "A sequence of operations treated as a single, atomic unit of work.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "LOCK",
+    "hint": "A mechanism that restricts concurrent access to shared resources.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DEADLOCK",
+    "hint": "A state where two threads are blocked, each waiting for the other's lock.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "MUTEX",
+    "hint": "A synchronization primitive used to grant exclusive resource access to one thread.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "SEMAPHORE",
+    "hint": "A variable controlling concurrent access to resources by multiple threads.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "EVENT",
+    "hint": "A message sent by an object to signal the occurrence of an action.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "HANDLER",
+    "hint": "A method registered to receive and process specific events.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "CALLBACK",
+    "hint": "A function passed as an argument to be executed after another task.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "LAMBDA",
+    "hint": "An anonymous function containing expressions or statements.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "LINQ",
+    "hint": "A set of technologies offering direct query integration in C#.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ENUMERABLE",
+    "hint": "An interface representing a forward-only read collection in .NET.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "YIELD",
+    "hint": "A statement returning each element of an iterator block sequentially.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ITERATOR",
+    "hint": "An object that enables traversing through a collection sequential list.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DICTIONARY",
+    "hint": "A collection of key-value pairs stored for fast hash-based retrieval.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "STACK",
+    "hint": "A collection storing elements in a Last-In, First-Out layout.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "QUEUE",
+    "hint": "A collection storing elements in a First-In, First-Out layout.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "LIST",
+    "hint": "A generic collection of elements accessible by index coordinates.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "POINTERS",
+    "hint": "Variables storing raw memory locations of other types.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "REFERENCE",
+    "hint": "A managed pointer reference to an object on the heap.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "MICROSERVICE",
+    "hint": "An architectural approach to building APIs as collections of small services.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DOCKER",
+    "hint": "A platform used to package applications into portable container images.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "CONTAINER",
+    "hint": "A lightweight, isolated runtime environment running an application.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "KUBERNETES",
+    "hint": "An orchestration engine used to deploy and scale container clusters.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DEPLOYMENT",
+    "hint": "The process of launching compiled code bundles to production servers.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "REFACTOR",
+    "hint": "Restructuring existing code without changing its external behavior.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ALGORITHM",
+    "hint": "A step-by-step procedure defined to solve a specific problem.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "COMPLEXITY",
+    "hint": "A measure of the resources (time/memory) required by an algorithm.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "RECURSION",
+    "hint": "A programming technique where a function calls itself to solve tasks.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ITERATION",
+    "hint": "The repetitive execution of a block of code via loops.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "WHILE",
+    "hint": "A loop that executes its body as long as a condition remains true.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "SWITCH",
+    "hint": "A control statement selection routing execution based on matching cases.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "INLINE",
+    "hint": "An optimization requesting compilers to replace function calls with actual code.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "VIRTUAL",
+    "hint": "A member modifier enabling overrides inside derived subclasses.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "OVERRIDE",
+    "hint": "A method modifier declaring new implementations of inherited virtual methods.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "PROPERTY",
+    "hint": "A member providing a flexible mechanism to read, write, or compute private values.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "CONSTRUCTOR",
+    "hint": "A special method called automatically when creating class instances.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "DESTRUCTOR",
+    "hint": "A method invoked immediately before garbage collection reclaims an object.",
+    "category": "IT & .NET"
+  },
+  {
+    "word": "ATOM",
+    "hint": "The basic unit of a chemical element containing protons and electrons.",
+    "category": "Science"
+  },
+  {
+    "word": "MOLECULE",
+    "hint": "The smallest particle of a substance containing two or more bound atoms.",
+    "category": "Science"
+  },
+  {
+    "word": "PROTON",
+    "hint": "A stable subatomic particle occurring in all atomic nuclei, with a positive charge.",
+    "category": "Science"
+  },
+  {
+    "word": "NEUTRON",
+    "hint": "A subatomic particle of about the same mass as a proton but without an electric charge.",
+    "category": "Science"
+  },
+  {
+    "word": "ELECTRON",
+    "hint": "A stable subatomic particle with a charge of negative electricity.",
+    "category": "Science"
+  },
+  {
+    "word": "QUARK",
+    "hint": "A fundamental constituent of matter that combines to form protons and neutrons.",
+    "category": "Science"
+  },
+  {
+    "word": "LEPTON",
+    "hint": "A subatomic particle, such as an electron or neutrino, that does not take part in strong interactions.",
+    "category": "Science"
+  },
+  {
+    "word": "BOSON",
+    "hint": "A subatomic particle, such as a photon, which obeys Bose-Einstein statistics.",
+    "category": "Science"
+  },
+  {
+    "word": "PHOTON",
+    "hint": "A particle representing a quantum of light or other electromagnetic radiation.",
+    "category": "Science"
+  },
+  {
+    "word": "GRAVITY",
+    "hint": "The force that attracts a body toward the center of the earth.",
+    "category": "Science"
+  },
+  {
+    "word": "FORCE",
+    "hint": "An interaction that, when unopposed, will change the motion of an object.",
+    "category": "Science"
+  },
+  {
+    "word": "MASS",
+    "hint": "A coherent, typically large body of matter with no definite shape.",
+    "category": "Science"
+  },
+  {
+    "word": "VELOCITY",
+    "hint": "The speed of something in a given direction coordinate.",
+    "category": "Science"
+  },
+  {
+    "word": "ACCELERATION",
+    "hint": "The rate of change of velocity of an object over time.",
+    "category": "Science"
+  },
+  {
+    "word": "MOMENTUM",
+    "hint": "The quantity of motion of a moving body, measured as a product of its mass and velocity.",
+    "category": "Science"
+  },
+  {
+    "word": "ENERGY",
+    "hint": "The quantitative property that must be transferred to an object to perform work on it.",
+    "category": "Science"
+  },
+  {
+    "word": "WORK",
+    "hint": "The measure of energy transfer that occurs when an object is moved by an external force.",
+    "category": "Science"
+  },
+  {
+    "word": "POWER",
+    "hint": "The rate at which work is done or energy is converted.",
+    "category": "Science"
+  },
+  {
+    "word": "PRESSURE",
+    "hint": "The continuous physical force exerted on or against an object by something in contact with it.",
+    "category": "Science"
+  },
+  {
+    "word": "TEMPERATURE",
+    "hint": "The degree or intensity of heat present in a substance or object.",
+    "category": "Science"
+  },
+  {
+    "word": "HEAT",
+    "hint": "The transfer of energy from a hotter body to a colder body.",
+    "category": "Science"
+  },
+  {
+    "word": "THERMODYNAMICS",
+    "hint": "The branch of physics that deals with the relationships between heat and other forms of energy.",
+    "category": "Science"
+  },
+  {
+    "word": "ENTROPY",
+    "hint": "A thermodynamic quantity representing the unavailability of a system's thermal energy for conversion into mechanical work.",
+    "category": "Science"
+  },
+  {
+    "word": "ENZYME",
+    "hint": "A substance produced by a living organism which acts as a catalyst to bring about a specific biochemical reaction.",
+    "category": "Science"
+  },
+  {
+    "word": "PROTEIN",
+    "hint": "Complex organic molecules composed of amino acid chains essential to all living organisms.",
+    "category": "Science"
+  },
+  {
+    "word": "DNA",
+    "hint": "A self-replicating material present in nearly all living organisms as the main constituent of chromosomes.",
+    "category": "Science"
+  },
+  {
+    "word": "RNA",
+    "hint": "A nucleic acid present in all living cells, acting as a messenger carrying instructions from DNA.",
+    "category": "Science"
+  },
+  {
+    "word": "GENE",
+    "hint": "A unit of heredity which is transferred from a parent to offspring.",
+    "category": "Science"
+  },
+  {
+    "word": "MUTATION",
+    "hint": "The changing of the structure of a gene, resulting in a variant form that may be transmitted to subsequent generations.",
+    "category": "Science"
+  },
+  {
+    "word": "EVOLUTION",
+    "hint": "The process by which different kinds of living organisms are thought to have developed and diversified from earlier forms.",
+    "category": "Science"
+  },
+  {
+    "word": "SPECIES",
+    "hint": "A group of living organisms consisting of similar individuals capable of exchanging genes or interbreeding.",
+    "category": "Science"
+  },
+  {
+    "word": "ORGANISM",
+    "hint": "An individual animal, plant, or single-celled life form.",
+    "category": "Science"
+  },
+  {
+    "word": "CELL",
+    "hint": "The smallest structural and functional unit of an organism, typically microscopic.",
+    "category": "Science"
+  },
+  {
+    "word": "NUCLEUS",
+    "hint": "The central and most essential part of an object, movement, or group, forming the basis for its activity and growth.",
+    "category": "Science"
+  },
+  {
+    "word": "MITOCHONDRIA",
+    "hint": "An organelle found in large numbers in most cells, in which the biochemical processes of respiration and energy production occur.",
+    "category": "Science"
+  },
+  {
+    "word": "CHLOROPLAST",
+    "hint": "An organelle in green plant cells which contains chlorophyll and in which photosynthesis takes place.",
+    "category": "Science"
+  },
+  {
+    "word": "PHOTOSYNTHESIS",
+    "hint": "The process by which green plants and some other organisms use sunlight to synthesize foods from carbon dioxide and water.",
+    "category": "Science"
+  },
+  {
+    "word": "RESPIRATION",
+    "hint": "A process in living organisms involving the production of energy, typically with the intake of oxygen and the release of carbon dioxide.",
+    "category": "Science"
+  },
+  {
+    "word": "MITOSIS",
+    "hint": "A type of cell division that results in two daughter cells each having the same number and kind of chromosomes as the parent nucleus.",
+    "category": "Science"
+  },
+  {
+    "word": "MEIOSIS",
+    "hint": "A type of cell division that results in four daughter cells each with half the number of chromosomes of the parent cell.",
+    "category": "Science"
+  },
+  {
+    "word": "CHROMOSOME",
+    "hint": "A threadlike structure of nucleic acids and protein found in the nucleus of most living cells, carrying genetic information in the form of genes.",
+    "category": "Science"
+  },
+  {
+    "word": "GENOME",
+    "hint": "The haploid set of chromosomes in a gamete or microorganism, or in each cell of a multicellular organism.",
+    "category": "Science"
+  },
+  {
+    "word": "ORGAN",
+    "hint": "A part of an organism that is typically self-contained and has a specific vital function.",
+    "category": "Science"
+  },
+  {
+    "word": "TISSUE",
+    "hint": "Any of the distinct types of material of which animals or plants are made, consisting of specialized cells and their products.",
+    "category": "Science"
+  },
+  {
+    "word": "SYSTEM",
+    "hint": "A set of organs in the body with a common function.",
+    "category": "Science"
+  },
+  {
+    "word": "ECOLOGY",
+    "hint": "The branch of biology that deals with the relations of organisms to one another and to their physical surroundings.",
+    "category": "Science"
+  },
+  {
+    "word": "BIOME",
+    "hint": "A large naturally occurring community of flora and fauna occupying a major habitat.",
+    "category": "Science"
+  },
+  {
+    "word": "HABITAT",
+    "hint": "The natural home or environment of an animal, plant, or other organism.",
+    "category": "Science"
+  },
+  {
+    "word": "PREDATOR",
+    "hint": "An animal that naturally preys on others.",
+    "category": "Science"
+  },
+  {
+    "word": "PREY",
+    "hint": "An animal that is caught and killed by another for food.",
+    "category": "Science"
+  },
+  {
+    "word": "SYMBIOSIS",
+    "hint": "Interaction between two different organisms living in close physical association, typically to the advantage of both.",
+    "category": "Science"
+  },
+  {
+    "word": "PARASITE",
+    "hint": "An organism that lives in or on an organism of another species (its host) and benefits by deriving nutrients at the other's expense.",
+    "category": "Science"
+  },
+  {
+    "word": "BACTERIA",
+    "hint": "Members of a large group of unicellular microorganisms which have cell walls but lack an organized nucleus.",
+    "category": "Science"
+  },
+  {
+    "word": "VIRUS",
+    "hint": "An infective agent that typically consists of a nucleic acid molecule in a protein coat and is able to multiply only within the living cells of a host.",
+    "category": "Science"
+  },
+  {
+    "word": "FUNGUS",
+    "hint": "Any of a group of spore-producing organisms feeding on organic matter, including molds, yeast, mushrooms, and toadstools.",
+    "category": "Science"
+  },
+  {
+    "word": "ALGAE",
+    "hint": "A simple, nonflowering, and typically aquatic plant of a large group that includes the seaweeds and many single-celled forms.",
+    "category": "Science"
+  },
+  {
+    "word": "PLANT",
+    "hint": "A living organism of the kind exemplified by trees, shrubs, herbs, grasses, ferns, and mosses.",
+    "category": "Science"
+  },
+  {
+    "word": "ANIMAL",
+    "hint": "A living organism that feeds on organic matter, typically having specialized sense organs and nervous system and able to respond rapidly to stimuli.",
+    "category": "Science"
+  },
+  {
+    "word": "VERTEBRATE",
+    "hint": "An animal of a large group distinguished by the possession of a backbone or spinal column.",
+    "category": "Science"
+  },
+  {
+    "word": "INVERTEBRATE",
+    "hint": "An animal lacking a backbone, such as an arthropod, mollusk, annelid, coelenterate, etc.",
+    "category": "Science"
+  },
+  {
+    "word": "MAMMAL",
+    "hint": "A warm-blooded vertebrate animal of a class that is distinguished by the possession of hair or fur, secretion of milk, and birth of live young.",
+    "category": "Science"
+  },
+  {
+    "word": "REPTILE",
+    "hint": "A vertebrate animal of a class that includes snakes, lizards, crocodiles, turtles, and tortoises.",
+    "category": "Science"
+  },
+  {
+    "word": "AMPHIBIAN",
+    "hint": "A cold-blooded vertebrate animal of a class that comprises the frogs, toads, newts, and salamanders.",
+    "category": "Science"
+  },
+  {
+    "word": "BIRD",
+    "hint": "A warm-blooded egg-laying vertebrate distinguished by the possession of feathers, wings, and a beak, and typically by being able to fly.",
+    "category": "Science"
+  },
+  {
+    "word": "FISH",
+    "hint": "A limbless cold-blooded vertebrate animal with gills and fins and living wholly in water.",
+    "category": "Science"
+  },
+  {
+    "word": "INSECT",
+    "hint": "A small arthropod animal that has six legs and generally one or two pairs of wings.",
+    "category": "Science"
+  },
+  {
+    "word": "ARACHNID",
+    "hint": "An arthropod of the class Arachnida, such as a spider or scorpion.",
+    "category": "Science"
+  },
+  {
+    "word": "MOLLUSK",
+    "hint": "An invertebrate of a large phylum which includes snails, slugs, mussels, and octopuses.",
+    "category": "Science"
+  },
+  {
+    "word": "CRUSTACEAN",
+    "hint": "An arthropod of the large, mainly aquatic group Crustacea, such as a crab, lobster, shrimp, or barnacle.",
+    "category": "Science"
+  },
+  {
+    "word": "PLANET",
+    "hint": "A celestial body moving in an elliptical orbit around a star.",
+    "category": "Science"
+  },
+  {
+    "word": "STAR",
+    "hint": "A fixed luminous point in the night sky which is a large, remote incandescent body like the sun.",
+    "category": "Science"
+  },
+  {
+    "word": "GALAXY",
+    "hint": "A system of millions or billions of stars, together with gas and dust, held together by gravitational attraction.",
+    "category": "Science"
+  },
+  {
+    "word": "UNIVERSE",
+    "hint": "All existing matter and space considered as a whole.",
+    "category": "Science"
+  },
+  {
+    "word": "NEBULA",
+    "hint": "A cloud of gas and dust in outer space, visible in the night sky either as an indistinct bright patch or as a dark silhouette.",
+    "category": "Science"
+  },
+  {
+    "word": "SUPERNOVA",
+    "hint": "A star that suddenly increases greatly in brightness because of a catastrophic explosion that ejects most of its mass.",
+    "category": "Science"
+  },
+  {
+    "word": "BLACKHOLE",
+    "hint": "A region of space having a gravitational field so intense that no matter or radiation can escape.",
+    "category": "Science"
+  },
+  {
+    "word": "ASTEROID",
+    "hint": "A small rocky body orbiting the sun.",
+    "category": "Science"
+  },
+  {
+    "word": "COMET",
+    "hint": "A celestial object consisting of a nucleus of ice and dust and, when near the sun, a tail of gas and dust particles pointing away from the sun.",
+    "category": "Science"
+  },
+  {
+    "word": "METEOR",
+    "hint": "A small body of matter from outer space that enters the earth's atmosphere, becoming incandescent as a result of friction and appearing as a streak of light.",
+    "category": "Science"
+  },
+  {
+    "word": "ORBIT",
+    "hint": "The curved path of a celestial object or spacecraft around a star, planet, or moon.",
+    "category": "Science"
+  },
+  {
+    "word": "GRAVITATION",
+    "hint": "Movement or a tendency to move toward a center of gravity.",
+    "category": "Science"
+  },
+  {
+    "word": "ECLIPSE",
+    "hint": "An obscuring of the light from one celestial body by the passage of another between it and the observer or between it and its source of illumination.",
+    "category": "Science"
+  },
+  {
+    "word": "SOLAR",
+    "hint": "Relating to or determined by the sun.",
+    "category": "Science"
+  },
+  {
+    "word": "LUNAR",
+    "hint": "Relating to or determined by the moon.",
+    "category": "Science"
+  },
+  {
+    "word": "TELESCOPE",
+    "hint": "An optical instrument designed to make distant objects appear nearer.",
+    "category": "Science"
+  },
+  {
+    "word": "MICROSCOPE",
+    "hint": "An optical instrument used for viewing very small objects.",
+    "category": "Science"
+  },
+  {
+    "word": "SPECTROSCOPY",
+    "hint": "The branch of science concerned with the investigation and measurement of spectra produced when matter interacts with or emits electromagnetic radiation.",
+    "category": "Science"
+  },
+  {
+    "word": "RADIATION",
+    "hint": "The emission of energy as electromagnetic waves or as moving subatomic particles.",
+    "category": "Science"
+  },
+  {
+    "word": "RADIOACTIVITY",
+    "hint": "The emission of ionizing radiation or particles caused by the spontaneous disintegration of atomic nuclei.",
+    "category": "Science"
+  },
+  {
+    "word": "HALFLIFE",
+    "hint": "The time taken for the radioactivity of a specified isotope to fall to half its original value.",
+    "category": "Science"
+  },
+  {
+    "word": "ISOTOPE",
+    "hint": "Each of two or more forms of the same element that contain equal numbers of protons but different numbers of neutrons.",
+    "category": "Science"
+  },
+  {
+    "word": "ELEMENT",
+    "hint": "A part or aspect of something abstract, especially one that is essential or characteristic.",
+    "category": "Science"
+  },
+  {
+    "word": "COMPOUND",
+    "hint": "A thing that is composed of two or more separate elements; a mixture.",
+    "category": "Science"
+  },
+  {
+    "word": "MIXTURE",
+    "hint": "A substance made by mixing other substances together.",
+    "category": "Science"
+  },
+  {
+    "word": "SOLUTION",
+    "hint": "A liquid mixture in which the minor component (the solute) is uniformly distributed within the major component (the solvent).",
+    "category": "Science"
+  },
+  {
+    "word": "REACTION",
+    "hint": "An action performed or a feeling experienced in response to a situation or event.",
+    "category": "Science"
+  },
+  {
+    "word": "CATALYST",
+    "hint": "A substance that increases the rate of a chemical reaction without itself undergoing any permanent chemical change.",
+    "category": "Science"
+  },
+  {
+    "word": "ACID",
+    "hint": "A chemical substance that neutralizes alkalis, dissolves some metals, and turns litmus paper red.",
+    "category": "Science"
+  },
+  {
+    "word": "BASE",
+    "hint": "A conceptual chemical substance that neutralizes acids, dissolves tissues, and turns litmus paper blue.",
+    "category": "Science"
+  },
+  {
+    "word": "PHOSPHORUS",
+    "hint": "A highly reactive nonmetal chemical element used in matches, fertilizers, and biological membranes.",
+    "category": "Science"
+  },
+  {
+    "word": "AFGHANISTAN",
+    "hint": "A landlocked South-Central Asian country bordering Pakistan and Iran.",
+    "category": "Countries"
+  },
+  {
+    "word": "ALBANIA",
+    "hint": "A Balkan nation in Southeastern Europe with Adriatic coastline.",
+    "category": "Countries"
+  },
+  {
+    "word": "ALGERIA",
+    "hint": "The largest country in Africa, situated on the Mediterranean coast.",
+    "category": "Countries"
+  },
+  {
+    "word": "ANDORRA",
+    "hint": "A tiny independent principality situated in the Pyrenees mountains between France and Spain.",
+    "category": "Countries"
+  },
+  {
+    "word": "ANGOLA",
+    "hint": "A Southern African nation with diverse terrain and Atlantic beaches.",
+    "category": "Countries"
+  },
+  {
+    "word": "ARGENTINA",
+    "hint": "A massive South American nation famous for tango dance and steak.",
+    "category": "Countries"
+  },
+  {
+    "word": "ARMENIA",
+    "hint": "A nation in the Caucasus region, formerly part of the Soviet Union.",
+    "category": "Countries"
+  },
+  {
+    "word": "AUSTRALIA",
+    "hint": "A large continent nation located in the Southern Hemisphere.",
+    "category": "Countries"
+  },
+  {
+    "word": "AUSTRIA",
+    "hint": "A landlocked Alpine country in Central Europe known for classical music.",
+    "category": "Countries"
+  },
+  {
+    "word": "AZERBAIJAN",
+    "hint": "A nation bordering the Caspian Sea, spanning Eastern Europe and Western Asia.",
+    "category": "Countries"
+  },
+  {
+    "word": "BAHAMAS",
+    "hint": "An archipelago country in the Atlantic Ocean near Florida.",
+    "category": "Countries"
+  },
+  {
+    "word": "BAHRAIN",
+    "hint": "A small island nation in the Persian Gulf near Saudi Arabia.",
+    "category": "Countries"
+  },
+  {
+    "word": "BANGLADESH",
+    "hint": "A South Asian country east of India on the Bay of Bengal.",
+    "category": "Countries"
+  },
+  {
+    "word": "BARBADOS",
+    "hint": "An eastern Caribbean island nation famous for beaches and rum.",
+    "category": "Countries"
+  },
+  {
+    "word": "BELGIUM",
+    "hint": "A Western European country known for medieval towns and chocolate.",
+    "category": "Countries"
+  },
+  {
+    "word": "BELIZE",
+    "hint": "A Central American nation bordering Mexico and Guatemala on the Caribbean Sea.",
+    "category": "Countries"
+  },
+  {
+    "word": "BENIN",
+    "hint": "A French-speaking West African nation bordering Togo and Nigeria.",
+    "category": "Countries"
+  },
+  {
+    "word": "BHUTAN",
+    "hint": "A Buddhist kingdom on the Himalayas' eastern edge near India.",
+    "category": "Countries"
+  },
+  {
+    "word": "BOLIVIA",
+    "hint": "A landlocked South American country containing the Andes mountains and Amazon basin.",
+    "category": "Countries"
+  },
+  {
+    "word": "BOTSWANA",
+    "hint": "A landlocked country in Southern Africa containing the Kalahari Desert.",
+    "category": "Countries"
+  },
+  {
+    "word": "BRAZIL",
+    "hint": "The largest South American nation, home to the Amazon rainforest.",
+    "category": "Countries"
+  },
+  {
+    "word": "BRUNEI",
+    "hint": "A tiny nation on the island of Borneo bordering Malaysia.",
+    "category": "Countries"
+  },
+  {
+    "word": "BULGARIA",
+    "hint": "A Balkan nation with diverse terrain and Black Sea coastline.",
+    "category": "Countries"
+  },
+  {
+    "word": "CAMBODIA",
+    "hint": "A Southeast Asian nation bordering Vietnam and Thailand, home to Angkor Wat.",
+    "category": "Countries"
+  },
+  {
+    "word": "CAMEROON",
+    "hint": "A Central African nation with varied geography and diverse wildlife.",
+    "category": "Countries"
+  },
+  {
+    "word": "CANADA",
+    "hint": "A vast North American country stretching from the US border to the Arctic.",
+    "category": "Countries"
+  },
+  {
+    "word": "CHILE",
+    "hint": "A long, narrow South American country stretching along the continent's western edge.",
+    "category": "Countries"
+  },
+  {
+    "word": "CHINA",
+    "hint": "The most populous East Asian nation, home to the Great Wall.",
+    "category": "Countries"
+  },
+  {
+    "word": "COLOMBIA",
+    "hint": "A South American nation with rainforests, Andes mountains, and coffee plantations.",
+    "category": "Countries"
+  },
+  {
+    "word": "CONGO",
+    "hint": "A Central African country dominated by the massive Congo River basin.",
+    "category": "Countries"
+  },
+  {
+    "word": "CROATIA",
+    "hint": "A Mediterranean nation on the Adriatic Sea, known for its thousands of islands.",
+    "category": "Countries"
+  },
+  {
+    "word": "CUBA",
+    "hint": "A Caribbean island nation under communist rule, famous for cigars.",
+    "category": "Countries"
+  },
+  {
+    "word": "CYPRUS",
+    "hint": "An island nation in the eastern Mediterranean Sea near Turkey.",
+    "category": "Countries"
+  },
+  {
+    "word": "DENMARK",
+    "hint": "A Nordic country in Northern Europe, home to the Lego brand.",
+    "category": "Countries"
+  },
+  {
+    "word": "ECUADOR",
+    "hint": "A South American country named after the equator line that bisects it.",
+    "category": "Countries"
+  },
+  {
+    "word": "EGYPT",
+    "hint": "A Northeast African country linking the Middle East with ancient pyramids.",
+    "category": "Countries"
+  },
+  {
+    "word": "ESTONIA",
+    "hint": "A Baltic country in Northern Europe known for its high-tech, digital government.",
+    "category": "Countries"
+  },
+  {
+    "word": "ETHIOPIA",
+    "hint": "A landlocked country in the Horn of Africa with ancient cultural history.",
+    "category": "Countries"
+  },
+  {
+    "word": "FIJI",
+    "hint": "An archipelago nation in the South Pacific Ocean with over 300 islands.",
+    "category": "Countries"
+  },
+  {
+    "word": "FINLAND",
+    "hint": "A Northern European country known for saunas and northern lights.",
+    "category": "Countries"
+  },
+  {
+    "word": "FRANCE",
+    "hint": "A Western European country famous for art, wine, and Paris.",
+    "category": "Countries"
+  },
+  {
+    "word": "GABON",
+    "hint": "A forested Central African country bordering the Atlantic Ocean.",
+    "category": "Countries"
+  },
+  {
+    "word": "GEORGIA",
+    "hint": "A country at the intersection of Europe and Asia, famous for ancient wine culture.",
+    "category": "Countries"
+  },
+  {
+    "word": "GERMANY",
+    "hint": "A major Central European nation known for engineering and history.",
+    "category": "Countries"
+  },
+  {
+    "word": "GHANA",
+    "hint": "A West African country on the Gulf of Guinea known for cocoa and gold.",
+    "category": "Countries"
+  },
+  {
+    "word": "GREECE",
+    "hint": "A Mediterranean nation in Southeastern Europe, the cradle of Western civilization.",
+    "category": "Countries"
+  },
+  {
+    "word": "GUATEMALA",
+    "hint": "A Central American nation south of Mexico, rich in Mayan history.",
+    "category": "Countries"
+  },
+  {
+    "word": "GUINEA",
+    "hint": "A West African nation bordering the Atlantic, rich in bauxite mineral deposits.",
+    "category": "Countries"
+  },
+  {
+    "word": "GUYANA",
+    "hint": "A South American nation bordering Venezuela, with English as the official language.",
+    "category": "Countries"
+  },
+  {
+    "word": "HAITI",
+    "hint": "A Caribbean country sharing the island of Hispaniola with the Dominican Republic.",
+    "category": "Countries"
+  },
+  {
+    "word": "HONDURAS",
+    "hint": "A Central American nation bordered by Guatemala, El Salvador, and Nicaragua.",
+    "category": "Countries"
+  },
+  {
+    "word": "HUNGARY",
+    "hint": "A landlocked Central European country split by the Danube River.",
+    "category": "Countries"
+  },
+  {
+    "word": "ICELAND",
+    "hint": "A volcanic Nordic island nation defined by dramatic glaciers and geysers.",
+    "category": "Countries"
+  },
+  {
+    "word": "INDIA",
+    "hint": "A South Asian country with a rich history and massive tech capital.",
+    "category": "Countries"
+  },
+  {
+    "word": "INDONESIA",
+    "hint": "The world's largest island country, situated in Southeast Asia.",
+    "category": "Countries"
+  },
+  {
+    "word": "IRAN",
+    "hint": "An Islamic republic in Western Asia, formerly known as Persia.",
+    "category": "Countries"
+  },
+  {
+    "word": "IRAQ",
+    "hint": "A Middle Eastern nation situated on the ancient Tigris and Euphrates rivers.",
+    "category": "Countries"
+  },
+  {
+    "word": "IRELAND",
+    "hint": "An island nation in northwestern Europe known for its lush green landscapes.",
+    "category": "Countries"
+  },
+  {
+    "word": "ISRAEL",
+    "hint": "A Middle Eastern country on the Mediterranean Sea, considered the biblical Holy Land.",
+    "category": "Countries"
+  },
+  {
+    "word": "ITALY",
+    "hint": "A boot-shaped Mediterranean country famous for cuisine, history, and Rome.",
+    "category": "Countries"
+  },
+  {
+    "word": "JAMAICA",
+    "hint": "A Caribbean island nation famous for reggae music and tropical beaches.",
+    "category": "Countries"
+  },
+  {
+    "word": "JAPAN",
+    "hint": "An East Asian island nation known for electronics and sushi.",
+    "category": "Countries"
+  },
+  {
+    "word": "JORDAN",
+    "hint": "A Middle Eastern nation bordering Israel, containing the ancient city of Petra.",
+    "category": "Countries"
+  },
+  {
+    "word": "KAZAKHSTAN",
+    "hint": "The world's largest landlocked country, situated in Central Asia.",
+    "category": "Countries"
+  },
+  {
+    "word": "KENYA",
+    "hint": "An East African country famous for wildlife safaris and rift valleys.",
+    "category": "Countries"
+  },
+  {
+    "word": "KUWAIT",
+    "hint": "A small Middle Eastern country on the Persian Gulf bordering Iraq.",
+    "category": "Countries"
+  },
+  {
+    "word": "LATVIA",
+    "hint": "A Baltic country in Northern Europe situated between Estonia and Lithuania.",
+    "category": "Countries"
+  },
+  {
+    "word": "LEBANON",
+    "hint": "A small Mediterranean country in the Middle East bordering Syria and Israel.",
+    "category": "Countries"
+  },
+  {
+    "word": "LIBERIA",
+    "hint": "A West African nation founded by free African-Americans in the 1800s.",
+    "category": "Countries"
+  },
+  {
+    "word": "LIBYA",
+    "hint": "A North African country bordering the Mediterranean Sea and Egypt.",
+    "category": "Countries"
+  },
+  {
+    "word": "LITHUANIA",
+    "hint": "The southernmost Baltic country in Northern Europe bordering Poland.",
+    "category": "Countries"
+  },
+  {
+    "word": "LUXEMBOURG",
+    "hint": "A small landlocked European duchy bordered by Belgium, France, and Germany.",
+    "category": "Countries"
+  },
+  {
+    "word": "MADAGASCAR",
+    "hint": "A massive island nation off the southeast coast of Africa with unique lemur species.",
+    "category": "Countries"
+  },
+  {
+    "word": "MALAYSIA",
+    "hint": "A Southeast Asian country split across the Malay Peninsula and Borneo island.",
+    "category": "Countries"
+  },
+  {
+    "word": "MALDIVES",
+    "hint": "A tropical island nation in the Indian Ocean known for coral reefs and luxury resorts.",
+    "category": "Countries"
+  },
+  {
+    "word": "MALI",
+    "hint": "A landlocked West African nation containing the ancient trade hub of Timbuktu.",
+    "category": "Countries"
+  },
+  {
+    "word": "MALTA",
+    "hint": "A small archipelago nation in the Mediterranean Sea south of Sicily.",
+    "category": "Countries"
+  },
+  {
+    "word": "MEXICO",
+    "hint": "A North American nation bordering the US, famous for tacos and ancient pyramids.",
+    "category": "Countries"
+  },
+  {
+    "word": "MONACO",
+    "hint": "A tiny sovereign city-state on the French Riviera famous for casinos.",
+    "category": "Countries"
+  },
+  {
+    "word": "MONGOLIA",
+    "hint": "A landlocked East Asian nation bordered by Russia and China, home of Genghis Khan.",
+    "category": "Countries"
+  },
+  {
+    "word": "MOROCCO",
+    "hint": "A North African country bordering the Atlantic and Mediterranean, known for spices.",
+    "category": "Countries"
+  },
+  {
+    "word": "MYANMAR",
+    "hint": "A Southeast Asian nation bordering India and Thailand, formerly known as Burma.",
+    "category": "Countries"
+  },
+  {
+    "word": "NEPAL",
+    "hint": "A Himalayan nation situated between India and China, home to Mount Everest.",
+    "category": "Countries"
+  },
+  {
+    "word": "NETHERLANDS",
+    "hint": "A flat European country famous for tulips, windmills, and canal systems.",
+    "category": "Countries"
+  },
+  {
+    "word": "NEWZEALAND",
+    "hint": "An island country in the southwestern Pacific Ocean famous for dramatic scenery.",
+    "category": "Countries"
+  },
+  {
+    "word": "NICARAGUA",
+    "hint": "The largest country in the Central American isthmus, bordered by Honduras and Costa Rica.",
+    "category": "Countries"
+  },
+  {
+    "word": "NIGERIA",
+    "hint": "The most populous country in Africa, located on the Gulf of Guinea.",
+    "category": "Countries"
+  },
+  {
+    "word": "NORWAY",
+    "hint": "A Nordic country in Northern Europe defined by deep coastal fjords.",
+    "category": "Countries"
+  },
+  {
+    "word": "OMAN",
+    "hint": "An Arabian Peninsula country bordering Yemen and the UAE on the Persian Gulf.",
+    "category": "Countries"
+  },
+  {
+    "word": "PAKISTAN",
+    "hint": "A South Asian country bordering India, Iran, and Afghanistan on the Arabian Sea.",
+    "category": "Countries"
+  },
+  {
+    "word": "PANAMA",
+    "hint": "A Central American nation split by the famous trans-oceanic canal.",
+    "category": "Countries"
+  },
+  {
+    "word": "PARAGUAY",
+    "hint": "A landlocked South American country bordering Brazil, Argentina, and Bolivia.",
+    "category": "Countries"
+  },
+  {
+    "word": "PERU",
+    "hint": "A South American country containing the Andes mountains and ancient Machu Picchu.",
+    "category": "Countries"
+  },
+  {
+    "word": "PHILIPPINES",
+    "hint": "An archipelagic country in Southeast Asia consisting of over 7,000 islands.",
+    "category": "Countries"
+  },
+  {
+    "word": "POLAND",
+    "hint": "A Central European country on the Baltic Sea known for its medieval architecture.",
+    "category": "Countries"
+  },
+  {
+    "word": "PORTUGAL",
+    "hint": "A southern European country bordering Spain on the Atlantic Ocean.",
+    "category": "Countries"
+  },
+  {
+    "word": "QATAR",
+    "hint": "A wealthy peninsular Middle Eastern country bordering Saudi Arabia on the Persian Gulf.",
+    "category": "Countries"
+  },
+  {
+    "word": "ROMANIA",
+    "hint": "A Southeastern European country known for forested Transylvania.",
+    "category": "Countries"
+  },
+  {
+    "word": "RUSSIA",
+    "hint": "The largest country in the world, spanning Eastern Europe and Northern Asia.",
+    "category": "Countries"
+  },
+  {
+    "word": "RWANDA",
+    "hint": "A landlocked Central African country known as the land of a thousand hills.",
+    "category": "Countries"
+  },
+  {
+    "word": "SAMOA",
+    "hint": "A Polynesian island country in the South Pacific Ocean.",
+    "category": "Countries"
+  },
+  {
+    "word": "SENEGAL",
+    "hint": "A West African country bordering Mauritania and Mali, home to Dakar.",
+    "category": "Countries"
+  },
+  {
+    "word": "SERBIA",
+    "hint": "A landlocked Balkan country in Southeastern Europe.",
+    "category": "Countries"
+  },
+  {
+    "word": "SEYCHELLES",
+    "hint": "An archipelago country of 115 islands in the Indian Ocean off East Africa.",
+    "category": "Countries"
+  },
+  {
+    "word": "SINGAPORE",
+    "hint": "A high-tech island city-state in Southeast Asia.",
+    "category": "Countries"
+  },
+  {
+    "word": "SLOVAKIA",
+    "hint": "A landlocked Central European country bordered by Poland and the Czech Republic.",
+    "category": "Countries"
+  },
+  {
+    "word": "SLOVENIA",
+    "hint": "A Central European country known for mountains, ski resorts, and lakes.",
+    "category": "Countries"
+  },
+  {
+    "word": "SOMALIA",
+    "hint": "A country located in the Horn of Africa with the longest coastline on the continent.",
+    "category": "Countries"
+  },
+  {
+    "word": "SOUTHAFRICA",
+    "hint": "The southernmost country in Africa, famous for Cape Town and safaris.",
+    "category": "Countries"
+  },
+  {
+    "word": "SOUTHKOREA",
+    "hint": "An East Asian nation on the southern half of the Korean Peninsula.",
+    "category": "Countries"
+  },
+  {
+    "word": "SPAIN",
+    "hint": "A southern European country bordering Portugal, famous for tapas and flamenco.",
+    "category": "Countries"
+  },
+  {
+    "word": "SRILANKA",
+    "hint": "An island nation in South Asia, formerly known as Ceylon.",
+    "category": "Countries"
+  },
+  {
+    "word": "SUDAN",
+    "hint": "A Northeast African country bordering Egypt and the Red Sea.",
+    "category": "Countries"
+  },
+  {
+    "word": "SWEDEN",
+    "hint": "A Nordic country in Northern Europe known for forests, lakes, and Ikea.",
+    "category": "Countries"
+  },
+  {
+    "word": "SWITZERLAND",
+    "hint": "A mountainous Central European country famous for lakes and neutrality.",
+    "category": "Countries"
+  },
+  {
+    "word": "SYRIA",
+    "hint": "A Western Asian country bordering Lebanon, Turkey, and Iraq.",
+    "category": "Countries"
+  },
+  {
+    "word": "TAIWAN",
+    "hint": "An island nation in East Asia near China, leading in semiconductor production.",
+    "category": "Countries"
+  },
+  {
+    "word": "TAJIKISTAN",
+    "hint": "A mountainous landlocked country in Central Asia bordering Afghanistan and China.",
+    "category": "Countries"
+  },
+  {
+    "word": "TANZANIA",
+    "hint": "An East African country containing Mount Kilimanjaro and Zanzibar island.",
+    "category": "Countries"
+  },
+  {
+    "word": "THAILAND",
+    "hint": "A Southeast Asian country known for tropical beaches, royal palaces, and street food.",
+    "category": "Countries"
+  },
+  {
+    "word": "TUNISIA",
+    "hint": "A North African country bordering the Mediterranean Sea and Sahara Desert.",
+    "category": "Countries"
+  },
+  {
+    "word": "TURKEY",
+    "hint": "A transcontinental country bridging Southeastern Europe and Western Asia.",
+    "category": "Countries"
+  },
+  {
+    "word": "UGANDA",
+    "hint": "A landlocked East African country bordering Lake Victoria.",
+    "category": "Countries"
+  },
+  {
+    "word": "UKRAINE",
+    "hint": "A large country in Eastern Europe bordering Russia and Poland.",
+    "category": "Countries"
+  },
+  {
+    "word": "URUGUAY",
+    "hint": "A South American nation known for its green interior and beach-lined coast.",
+    "category": "Countries"
+  },
+  {
+    "word": "UZBEKISTAN",
+    "hint": "A doubly landlocked Central Asian country bordering Kazakhstan.",
+    "category": "Countries"
+  },
+  {
+    "word": "VENEZUELA",
+    "hint": "A Northern South American country with Caribbean coastlines and Angel Falls.",
+    "category": "Countries"
+  },
+  {
+    "word": "VIETNAM",
+    "hint": "A Southeast Asian country on the South China Sea known for beaches and rivers.",
+    "category": "Countries"
+  },
+  {
+    "word": "YEMEN",
+    "hint": "A country at the southern end of the Arabian Peninsula bordering Saudi Arabia.",
+    "category": "Countries"
+  },
+  {
+    "word": "ZAMBIA",
+    "hint": "A landlocked country in Southern Africa containing the Victoria Falls.",
+    "category": "Countries"
+  },
+  {
+    "word": "ZIMBABWE",
+    "hint": "A landlocked Southern African nation bordered by South Africa and Botswana.",
+    "category": "Countries"
+  },
+  {
+    "word": "NEXUS",
+    "hint": "The central core database system of the corporation.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SUBNET",
+    "hint": "A segmented section of the local intranet network.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "FIREWALL",
+    "hint": "A security barrier designed to block unauthorized network breaches.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CORTEX",
+    "hint": "The prefrontal pre-processing unit of your cybernetic brain.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "QUANTUM",
+    "hint": "The subatomic processing standard powering modern decryptors.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "OVERCLOCK",
+    "hint": "A calibration state that pushes implant performance past safe bounds.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SYNAPSE",
+    "hint": "The biological electrical connection point for neuro-transmission.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "IMPLANT",
+    "hint": "A cybernetic hardware mod integrated directly into organic tissue.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DECIPHER",
+    "hint": "The action of unlocking encrypted digital logs.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "BIOMETRICS",
+    "hint": "Somatic measurements used to establish identity matrices.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CYBERDECK",
+    "hint": "A portable hardware deck used by hacker runners to breach subnets.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "MAINFRAME",
+    "hint": "The high-capacity master server hosting corporate firewall nodes.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "HARMONIZER",
+    "hint": "A dual-sine wave tuning grid used to sync wave frequencies.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PROTOCOL",
+    "hint": "A set of daily objectives configured to calibrate your habits.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CYBERNETIC",
+    "hint": "Relating to the science of communications and automatic control systems in machine and living things.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "TELEMETRY",
+    "hint": "The automatic measurement and transmission of data from remote sources.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ENCRYPTION",
+    "hint": "The process of converting information or data into a code, especially to prevent unauthorized access.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DECRYPTION",
+    "hint": "The process of taking encoded or encrypted text and converting it back into readable text.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SUBROUTINE",
+    "hint": "A set of instructions designed to perform a frequently used operation within a program.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "BACKDOOR",
+    "hint": "A feature or defect of a computer system that allows surreptitious unauthorized access.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "MALWARE",
+    "hint": "Software that is specifically designed to disrupt, damage, or gain unauthorized access to a computer system.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "FIRMWARE",
+    "hint": "Permanent software programmed into a read-only memory chip.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "HARDWARE",
+    "hint": "The physical components of a computer system or cybernetic deck.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SOFTWARE",
+    "hint": "The programs and other operating information used by a computer system.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "INTERACTION",
+    "hint": "Reciprocal action or influence between organic users and implants.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "BIOMETRIC",
+    "hint": "Relating to measurements of human physical characteristics for identification.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "NEUROTRANSMITTER",
+    "hint": "A chemical substance that is released at the end of a nerve fiber by the arrival of a nerve impulse.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SYNAPTIC",
+    "hint": "Relating to a synapse or synapses between nerve cells.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DIVERGENCE",
+    "hint": "The process or state of dividing or diverging, especially in neural paths.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "OVERRIDE",
+    "hint": "Use one's authority to reject or cancel an automatic system process.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CALIBRATOR",
+    "hint": "An instrument used to calibrate or calibrate adjustments on implants.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "RESONATOR",
+    "hint": "A device or system that exhibits resonance or resonant behavior.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "MODULATOR",
+    "hint": "A device that varies the amplitude, frequency, or phase of a carrier wave.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DECODER",
+    "hint": "A device or program that translates encoded signals into a readable format.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ENCODER",
+    "hint": "A device or program that converts data into a coded format.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "MULTIPLEXER",
+    "hint": "A device that selects between multiple analog or digital input signals and forwards it to a single line.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "TRANSCEIVER",
+    "hint": "A device that can both transmit and receive communications.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "AMPLIFIER",
+    "hint": "An electronic device for increasing the amplitude of electrical signals.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CONDUCTOR",
+    "hint": "A material or device that conducts or transmits heat, electricity, or neural pulses.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "INSULATOR",
+    "hint": "A substance which does not readily allow the passage of heat, electricity, or neural noise.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "TRANSISTOR",
+    "hint": "A semiconductor device with three terminals, used for amplification and switching.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CAPACITOR",
+    "hint": "A device used to store an electric charge, consisting of one or more pairs of conductors separated by an insulator.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "RESISTOR",
+    "hint": "A device having a designed resistance to the passage of an electric current.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DIODE",
+    "hint": "A semiconductor device with two terminals, typically allowing the flow of current in one direction only.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "MICROCHIP",
+    "hint": "A tiny wafer of semiconducting material used to make an integrated circuit.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PROCESSOR",
+    "hint": "A machine or chip that processes data, especially the central processing unit of a cyberdeck.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "MOTHERBOARD",
+    "hint": "A printed circuit board containing the principal components of a computer or cyberdeck.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PERIPHERAL",
+    "hint": "An auxiliary device such as a keyboard, mouse, or neural link that connects to a cyberdeck.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "TERMINAL",
+    "hint": "A device or screen terminal on which data can be entered or displayed.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CONSOLE",
+    "hint": "A panel or unit accommodating controls for electronic or cybernetic equipment.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "INTEGRATION",
+    "hint": "The action or process of integrating implant modules into organic brains.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CALIBRATION",
+    "hint": "The act of calibrating or checking details on implants to match system standards.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DIAGNOSTIC",
+    "hint": "A program or routine used to identify errors or problems in a cyberdeck.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "TELEPORT",
+    "hint": "Transport across neural networks instantly via data tunnels.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SIMULATION",
+    "hint": "The production of a computer model of something, especially for purpose of study.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "VIRTUALIZATION",
+    "hint": "The act of creating a virtual rather than actual version of something, such as an operating system.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CONTAINERIZATION",
+    "hint": "The packaging of software code with just the operating system libraries needed to run it.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SANDBOX",
+    "hint": "An isolated testing environment that enables users to run untested programs without risking the system.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "HYPERVISOR",
+    "hint": "A program that allows multiple operating systems to share a single hardware host.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "GATEWAY",
+    "hint": "A device used to connect two different networks, especially for connecting home nodes to the net.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ROUTER",
+    "hint": "A device that forwards data packets between computer networks.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SWITCH",
+    "hint": "A device for making and breaking the connection in an electric circuit or routing data pack streams.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "INTRUSION",
+    "hint": "The action of intruding or invading corporate servers without permissions.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DETECTION",
+    "hint": "The action or process of identifying the presence of unauthorized runner intrusion.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PREVENTION",
+    "hint": "The action of stopping intrusion attempts before they breach subnets.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "VULNERABILITY",
+    "hint": "A weakness which can be exploited by a malicious runner to perform unauthorized actions.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "EXPLOIT",
+    "hint": "A software tool designed to take advantage of a vulnerability in a system.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PAYLOAD",
+    "hint": "The part of transmitted data that is the actual intended message or malicious code execution.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "RANSOMWARE",
+    "hint": "A type of malicious software designed to block access to a computer system until money is paid.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SPYWARE",
+    "hint": "Software that enables a runner to obtain covert information about another's computer activities.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ADWARE",
+    "hint": "Software that automatically displays or downloads advertising material.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ROOTKIT",
+    "hint": "A set of software tools that enable an unauthorized user to gain control of a computer system covertly.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "TROJAN",
+    "hint": "A program designed to breach security by masquerading as something harmless.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "WORM",
+    "hint": "A self-replicating program that spreads through computer networks without human interaction.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "BOTNET",
+    "hint": "A network of private computers infected with malicious software and controlled as a group.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PHISHING",
+    "hint": "The fraudulent practice of sending messages to induce individuals to reveal personal information.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SPOOFING",
+    "hint": "A technique used to gain unauthorized access to computers, wherein the intruder sends messages with a forged IP.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SNIFFING",
+    "hint": "The practice of capturing and monitoring data packets flowing across a network.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "HIJACKING",
+    "hint": "Taking control of a computer system, connection, or process without permission.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DECRYPTER",
+    "hint": "A software decryption routine used to reverse cryptographic ciphers.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ENCRYPTER",
+    "hint": "A cryptographic routine used to lock documents into unreadable ciphertext.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CIPHERTEXT",
+    "hint": "Encrypted text that cannot be read without a key.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PLAINTEXT",
+    "hint": "Text that is not computationally encrypted and is human-readable.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CRYPTOGRAPHY",
+    "hint": "The art of writing or solving ciphers to protect private communications.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "STEGANOGRAPHY",
+    "hint": "The practice of concealing messages or information within other non-secret data.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ANONYMITY",
+    "hint": "The state of being anonymous and untraceable on subnet routing streams.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "PSEUDONYM",
+    "hint": "A synthetic name or handle used by cyber runners on darknet nodes.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SMARTCONTRACT",
+    "hint": "A self-executing contract with terms directly written into lines of code.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "BIOPORT",
+    "hint": "A connection slot grafted to the spine for neural interfaces.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DATALINK",
+    "hint": "A synchronized communication link transmitting high-bandwidth digital data.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SENSORS",
+    "hint": "Cybernetic scanners detecting heat, light, and biometric feedback.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "GRID",
+    "hint": "The regional power and internet backbone supporting municipal implants.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "NANOBOT",
+    "hint": "Microscopic robots injected into the bloodstream to repair cell tissue.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "CRYPTER",
+    "hint": "An execution algorithm used to obfuscate software payloads.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "RETINA",
+    "hint": "An eye-scanning target surface used for biometric verification.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "DAMPENER",
+    "hint": "A hardware buffer minimizing electrical or neural resonance feedback.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "NODE",
+    "hint": "An active connection terminal or junction point in a network network.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "BUFFER",
+    "hint": "A temporary storage holding area for input and output data packets.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "SATELLITE",
+    "hint": "An orbital communication node relaying signals across the globe.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "INFECT",
+    "hint": "The act of executing malicious payload codes within host nodes.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "MAINFRAME",
+    "hint": "A master high-throughput processing terminal in a server farm.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "ENCLAVE",
+    "hint": "A highly secured virtual region isolated from standard subnets.",
+    "category": "Cybernetic"
+  },
+  {
+    "word": "LOGOUT",
+    "hint": "The action of terminating your connection session to a remote host.",
+    "category": "Cybernetic"
+  }
+]

@@ -1,0 +1,209 @@
+<div class="h-full flex flex-col pt-4 pb-10">
+  
+  <!-- Header HUD -->
+  <header class="flex justify-between items-center mb-8">
+    <div>
+      <div class="flex items-center gap-4 mb-2">
+        <div class="w-3 h-3 bg-evolv-primary rounded-full animate-pulse shadow-[0_0_10px_rgba(139,92,246,0.8)]"></div>
+        <h2 class="text-4xl font-bold text-white tracking-wider">Mainframe Cipher Breaker</h2>
+      </div>
+      <p class="text-evolv-muted tracking-wide font-inter">Crack encrypted corporate ciphers in real-time to farm somatic cash and synchronize synapses.</p>
+    </div>
+    
+    <div class="glass-panel px-6 py-3 rounded-full flex items-center gap-4 border-evolv-primary/20 shadow-[0_0_15px_rgba(139,92,246,0.05)]">
+      <span class="text-evolv-primary font-bold uppercase tracking-widest text-xs">MAINFRAME PORT</span>
+      <div class="w-px h-4 bg-white/20"></div>
+      <span class="text-white font-mono font-bold tracking-wider">STAGE {{ stage() }}</span>
+    </div>
+  </header>
+
+  <!-- Category Toggles -->
+  <div class="flex flex-wrap gap-3 mb-6">
+    <button *ngFor="let cat of categories"
+            (click)="changeCategory(cat)"
+            [ngClass]="selectedCategory() === cat ? 'bg-evolv-primary text-white border-evolv-primary shadow-[0_0_12px_rgba(139,92,246,0.4)]' : 'bg-white/5 border-white/10 text-white/60 hover:text-white hover:bg-white/10'"
+            class="px-5 py-2.5 rounded-xl border text-xs font-bold font-mono tracking-wider transition-all uppercase cursor-pointer">
+      {{ cat }}
+    </button>
+  </div>
+
+  <!-- Gaming Sector Workspace -->
+  <div class="flex-1 grid grid-cols-12 gap-8 items-stretch">
+    
+    <!-- Left Panel: The Interactive Decryption Deck -->
+    <div class="col-span-12 lg:col-span-8 glass-panel p-8 rounded-3xl relative overflow-hidden flex flex-col justify-between min-h-[460px]">
+      <div class="absolute top-0 left-0 w-full h-[2px] bg-evolv-primary/20 shadow-[0_0_20px_rgba(139,92,246,0.8)]"></div>
+      
+      <!-- Stage Info Glitcher -->
+      <div class="flex justify-between items-center mb-6">
+        <span class="text-[10px] font-mono text-evolv-muted tracking-widest uppercase">Decryption Matrix V2.0</span>
+        <span class="text-[10px] font-mono text-evolv-primary font-bold uppercase tracking-wider">INPUT STREAM ACTIVE</span>
+      </div>
+
+      <!-- Decryption Solved/Failed Overlays -->
+      <div class="flex-1 flex flex-col items-center justify-center py-4">
+        
+        <!-- Game ACTIVE: Display output slot cells -->
+        <div *ngIf="gameStatus() === 'ACTIVE'" class="flex flex-wrap justify-center gap-3 mb-10 w-full">
+          <!-- Filled Slots -->
+          <button *ngFor="let answer of userAnswer(); let idx = index"
+                  (click)="removeChar(idx)"
+                  class="w-14 h-14 rounded-xl border border-[#00E5FF]/40 bg-[#00E5FF]/5 text-[#00E5FF] font-mono text-2xl font-bold flex items-center justify-center shadow-[0_0_10px_rgba(0,229,255,0.15)] hover:bg-[#00E5FF]/20 transition-all cursor-pointer">
+            {{ answer.char }}
+          </button>
+          
+          <!-- Blank/Blinking Slots -->
+          <div *ngFor="let empty of emptySlots()" 
+               class="w-14 h-14 rounded-xl border border-white/10 bg-black/40 text-white/30 font-mono text-2xl font-bold flex items-center justify-center border-dashed animate-pulse">
+            _
+          </div>
+        </div>
+
+        <!-- Scrambled Input keypads pool -->
+        <div *ngIf="gameStatus() === 'ACTIVE'" class="flex flex-wrap justify-center gap-3 w-full">
+          <button *ngFor="let item of scrambledLetters(); let idx = index"
+                  (click)="selectChar(idx)"
+                  [disabled]="item.used"
+                  [ngClass]="item.used ? 'border-white/5 opacity-20 text-white/10 bg-white/2' : 'border-white/15 bg-black/30 hover:border-evolv-primary hover:text-evolv-primary hover:shadow-[0_0_12px_rgba(139,92,246,0.25)] text-white'"
+                  class="w-12 h-12 rounded-lg border font-mono text-lg font-bold flex items-center justify-center transition-all cursor-pointer">
+            {{ item.char }}
+          </button>
+        </div>
+
+        <!-- Sentence Hint Bar -->
+        <div *ngIf="gameStatus() === 'ACTIVE'" class="mt-8 border border-white/5 bg-black/40 px-6 py-3.5 rounded-2xl max-w-lg text-center shadow-inner">
+          <span class="text-[9px] uppercase tracking-widest text-evolv-primary font-bold block mb-1">Decryption Hint Subroutine</span>
+          <p class="text-xs text-white/80 font-inter leading-relaxed italic">"{{ currentHint() }}"</p>
+        </div>
+
+        <!-- Solved Glitch Alert -->
+        <div *ngIf="gameStatus() === 'SOLVED'" class="text-center py-6 flex flex-col items-center gap-6">
+          <div class="border border-green-500 bg-green-500/10 text-green-400 px-8 py-5 rounded-2xl max-w-md shadow-[0_0_20px_rgba(34,197,94,0.15)] font-mono">
+            <h3 class="font-bold text-lg uppercase tracking-widest mb-1.5 glitch-text">Cipher Decrypted</h3>
+            <p class="text-xs text-white/80 mb-4">Mainframe logs breached. Sync rewards cataloged to cache.</p>
+            <div class="flex justify-center gap-4 text-xs font-bold text-yellow-400">
+              <span>+{{ hintUsed() ? xpReward() / 2 : xpReward() }} XP</span>
+              <span>+{{ hintUsed() ? creditsReward() / 2 : creditsReward() }} Credits</span>
+            </div>
+          </div>
+          <button (click)="advanceNextStage()" 
+                  class="bg-green-500 hover:bg-green-600 text-black font-bold uppercase tracking-widest text-xs px-8 py-4 rounded-xl transition-all shadow-[0_0_15px_rgba(34,197,94,0.3)] cursor-pointer">
+            [ Advance to Stage {{ stage() + 1 }} ]
+          </button>
+        </div>
+
+        <!-- Failed Alert -->
+        <div *ngIf="gameStatus() === 'FAILED'" class="text-center py-6 flex flex-col items-center gap-6">
+          <div class="border border-red-500 bg-red-500/10 text-red-400 px-8 py-5 rounded-2xl max-w-md shadow-[0_0_20px_rgba(239,68,68,0.15)] font-mono">
+            <h3 class="font-bold text-lg uppercase tracking-widest mb-1.5">Node Lockout</h3>
+            <p class="text-xs text-white/80">Decryption timing window expired. Node has severed somatic connection.</p>
+          </div>
+          <button (click)="restartGame()" 
+                  class="bg-red-500 hover:bg-red-600 text-white font-bold uppercase tracking-widest text-xs px-8 py-4 rounded-xl transition-all shadow-[0_0_15px_rgba(239,68,68,0.3)] cursor-pointer">
+            [ Reboot Decryptor Matrix ]
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Footer Control Panel -->
+      <div *ngIf="gameStatus() === 'ACTIVE'" class="flex gap-4 border-t border-white/5 pt-6 justify-between items-center">
+        <button (click)="clearAnswer()" 
+                class="border border-white/10 hover:border-white/30 text-white/60 hover:text-white rounded-xl px-6 py-3 transition-all text-xs font-bold font-mono uppercase cursor-pointer">
+          [ Flush Input ]
+        </button>
+        <span class="text-[9px] font-mono text-evolv-muted">PHYSICAL KEYBOARD TYPE INPUT CONSOLE HOOKED</span>
+      </div>
+
+    </div>
+
+    <!-- Right Panel: Telemetry & Hint Operators -->
+    <div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+      
+      <!-- Stage & Timing HUD -->
+      <div class="glass-panel p-6 rounded-3xl border-white/5 flex flex-col gap-4">
+        <h3 class="font-semibold text-white/80 uppercase tracking-[0.2em] text-[10px]">Breach Telemetry Status</h3>
+        
+        <!-- Timer Clock and Progress Bar -->
+        <div class="flex flex-col gap-2">
+          <div class="flex justify-between items-end">
+            <span class="text-[10px] text-evolv-muted uppercase">Timer Sweep</span>
+            <span [ngClass]="timeLeft() < 10 ? 'text-red-500 font-bold animate-pulse' : 'text-white'" 
+                  class="font-mono text-2xl font-bold">{{ timeLeft() }}s</span>
+          </div>
+          <div class="w-full h-2 bg-black/40 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-evolv-primary to-evolv-secondary shadow-[0_0_10px_rgba(139,92,246,0.5)] transition-all duration-1000"
+                 [style.width.%]="(timeLeft() / (50 - stage() * 4)) * 100"
+                 [ngClass]="{'from-red-500 to-orange-500': timeLeft() < 10}"></div>
+          </div>
+        </div>
+
+        <!-- Reward Telemetry Box -->
+        <div class="bg-black/30 border border-white/5 rounded-2xl p-4 flex flex-col gap-3">
+          <span class="text-[9px] uppercase tracking-widest text-evolv-muted block">Estimated Stage Payout</span>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <span class="text-[10px] text-evolv-muted block">Exp Synced</span>
+              <span class="text-white font-mono text-lg font-bold">+{{ xpReward() }} XP</span>
+            </div>
+            <div>
+              <span class="text-[10px] text-evolv-muted block">Somatic cash</span>
+              <span class="text-white font-mono text-lg font-bold">+{{ creditsReward() }}c</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- High-Tech Hints Decoders -->
+      <div class="glass-panel p-6 rounded-3xl border-white/5 flex flex-col gap-4">
+        <h3 class="font-semibold text-white/80 uppercase tracking-[0.2em] text-[10px]">Hacker Decoder Hint Subroutines</h3>
+        
+        <div class="flex flex-col gap-3">
+          <!-- Character Injector -->
+          <button (click)="decipherHint()"
+                  [disabled]="state.credits() < 50 || gameStatus() !== 'ACTIVE'"
+                  [ngClass]="(state.credits() >= 50 && gameStatus() === 'ACTIVE') ? 'border-evolv-primary/30 hover:border-evolv-primary hover:bg-evolv-primary/10 text-white cursor-pointer' : 'border-white/5 text-white/20 bg-white/3 cursor-not-allowed'"
+                  class="p-4 border rounded-2xl flex justify-between items-center transition-all duration-200">
+            <div class="text-left">
+              <div class="font-bold text-xs">Inject Decipher Subroutine</div>
+              <div class="text-[9px] text-evolv-muted font-mono mt-0.5">Locks in next correct character. Disables perfect bonus.</div>
+            </div>
+            <span class="text-[10px] font-mono text-yellow-400 bg-yellow-500/5 px-2.5 py-1 rounded border border-yellow-500/10">
+              50 Credits
+            </span>
+          </button>
+
+          <!-- Bypass Lock -->
+          <button (click)="bypassCipher()"
+                  [disabled]="gameStatus() !== 'ACTIVE'"
+                  [ngClass]="gameStatus() === 'ACTIVE' ? 'border-red-500/30 hover:border-red-500 hover:bg-red-500/10 text-white cursor-pointer' : 'border-white/5 text-white/20 bg-white/3 cursor-not-allowed'"
+                  class="p-4 border rounded-2xl flex justify-between items-center transition-all duration-200">
+            <div class="text-left">
+              <div class="font-bold text-xs text-red-400">Force Network Bypass</div>
+              <div class="text-[9px] text-evolv-muted font-mono mt-0.5">Solves node immediately, but halves stage credit/XP rewards.</div>
+            </div>
+            <span class="text-[10px] font-mono text-red-400 bg-red-500/5 px-2.5 py-1 rounded border border-red-500/10">
+              Bypass
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Decryption Manual -->
+      <div class="glass-panel p-6 rounded-3xl border-evolv-primary/20 bg-evolv-primary/5">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="w-1.5 h-1.5 rounded-full bg-evolv-primary animate-pulse"></span>
+          <h4 class="font-bold text-evolv-primary uppercase tracking-widest text-[10px]">Cipher Breaker Handbook</h4>
+        </div>
+        <ul class="text-[10px] font-mono text-evolv-muted list-decimal list-inside space-y-2 leading-relaxed">
+          <li>A scrambled mainframe password is loaded in cards.</li>
+          <li>Type characters on your physical keyboard to place them into slots, or click the nodes directly.</li>
+          <li>Press Backspace to delete incorrect inputs, or click letters in the answer slots.</li>
+          <li>Unscramble all characters correctly before the system sweep countdown hits zero!</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</div>

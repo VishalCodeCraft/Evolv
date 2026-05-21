@@ -1,0 +1,83 @@
+<aside class="h-auto md:h-full bg-black/40 backdrop-blur-xl border-b md:border-b-0 md:border-r border-white/10 flex flex-col p-4 md:p-6 relative overflow-hidden transition-all duration-500">
+  <!-- Glowing Background Accent -->
+  <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-evolv-primary/5 to-transparent pointer-events-none"></div>
+
+  <!-- Header Area -->
+  <div class="flex items-center gap-3 mb-4 md:mb-10 relative z-10">
+    <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-evolv-primary to-evolv-secondary p-[1px] shadow-holographic-primary">
+      <div class="w-full h-full bg-black rounded-[7px] flex items-center justify-center">
+        <div class="w-3 h-3 bg-white rounded-full animate-pulse shadow-[0_0_10px_#fff]"></div>
+      </div>
+    </div>
+    <h1 class="text-2xl font-bold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-white to-evolv-muted">EVOLV</h1>
+  </div>
+
+  <!-- Neural Biometrics Stream Widget -->
+  <div class="hidden md:block mb-8 p-3 rounded-xl border border-white/5 bg-black/20 relative z-10 overflow-hidden">
+    <div class="flex justify-between items-center text-[9px] font-mono text-evolv-muted uppercase tracking-widest mb-1.5">
+      <span>Neural Biometrics</span>
+      <span [ngClass]="focusIntensity > 0.6 ? 'text-evolv-secondary font-bold' : 'text-evolv-primary'" class="animate-pulse">
+        {{ focusIntensity > 0.6 ? 'BETA FOCUS FLOW' : 'ALPHA COG REST' }}
+      </span>
+    </div>
+    <canvas #eegCanvas class="w-full h-10 bg-black/40 border border-white/5 rounded-lg"></canvas>
+    <div class="flex justify-between items-center text-[8px] font-mono text-evolv-muted mt-1">
+      <span>FREQ: {{ focusFrequency().toFixed(1) }} Hz</span>
+      <span>INDEX: {{ (focusIntensity * 100).toFixed(0) }}%</span>
+    </div>
+  </div>
+
+  <!-- Navigation Links -->
+  <div class="flex flex-row md:flex-col gap-2 relative z-10 overflow-x-auto md:overflow-visible pb-2 md:pb-0 scrollbar-hide">
+    @for (item of navItems; track item.path) {
+      <a [routerLink]="item.path" 
+         routerLinkActive="bg-evolv-primary/10 border-evolv-primary text-white shadow-holographic-primary"
+         [routerLinkActiveOptions]="{exact: true}"
+         (mouseenter)="audio.playHover()"
+         (click)="audio.playSelect()"
+         class="flex items-center gap-4 px-4 py-3 rounded-xl border border-transparent text-evolv-muted hover:text-white hover:bg-white/5 transition-all duration-300 group whitespace-nowrap md:whitespace-normal">
+        
+        <svg class="w-6 h-6 transition-transform group-hover:scale-110 group-hover:text-evolv-primary" 
+             [class.text-evolv-primary]="$any(rla).isActive"
+             fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" #rla="routerLinkActive" routerLinkActive>
+          <path stroke-linecap="round" stroke-linejoin="round" [attr.d]="item.icon" />
+        </svg>
+        
+        <span class="font-medium tracking-wide text-sm">{{ item.label }}</span>
+      </a>
+    }
+  </div>
+
+  <!-- Bottom System Status -->
+  <div class="hidden md:block mt-auto relative z-10 p-4 rounded-xl bg-black/20 border border-white/5 backdrop-blur-sm">
+    <div class="flex justify-between items-center mb-2">
+      <span class="text-xs uppercase tracking-widest text-evolv-muted">Lv. {{ state.level() }} Sync</span>
+      <span class="w-2 h-2 rounded-full bg-evolv-secondary animate-ping"></span>
+    </div>
+    <div class="w-full h-1 bg-white/10 rounded-full overflow-hidden relative mb-3">
+      <div class="h-full bg-evolv-secondary shadow-holographic-secondary transition-all duration-1000" [style.width.%]="state.xpProgress()"></div>
+    </div>
+    
+    <div class="flex justify-between items-center text-xs border-t border-white/5 pt-2">
+      <span class="text-evolv-muted font-mono uppercase tracking-wider">Credits</span>
+      <span class="text-evolv-secondary font-mono font-bold">{{ state.credits() }} CREDS</span>
+    </div>
+
+    <!-- Cyber Audio Controller -->
+    <div class="mt-4 pt-3 border-t border-white/5 flex gap-2 justify-between">
+      <button (click)="audio.toggleAudio()" 
+              [ngClass]="audio.isAudioEnabled() ? 'text-evolv-primary border-evolv-primary/40 bg-evolv-primary/5' : 'text-white/30 border-white/10'"
+              class="flex-1 py-1.5 px-1 border rounded-lg text-[9px] uppercase tracking-widest font-bold transition-all text-center cursor-pointer select-none">
+        SFX: {{ audio.isAudioEnabled() ? 'ON' : 'OFF' }}
+      </button>
+      <button (click)="audio.toggleDrone()" 
+              [ngClass]="audio.isDroneEnabled() ? 'text-evolv-secondary border-evolv-secondary/40 bg-evolv-secondary/5' : 'text-white/30 border-white/10'"
+              class="flex-1 py-1.5 px-1 border rounded-lg text-[9px] uppercase tracking-widest font-bold transition-all text-center cursor-pointer select-none">
+        DRONE: {{ audio.isDroneEnabled() ? 'ON' : 'OFF' }}
+      </button>
+    </div>
+  </div>
+
+  <!-- Background decorative elements -->
+  <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-evolv-primary/10 to-transparent pointer-events-none opacity-50"></div>
+</aside>

@@ -1,0 +1,209 @@
+<div class="h-full flex flex-col pt-4 pb-10">
+  <!-- Header Section -->
+  <header class="flex justify-between items-center mb-8">
+    <div>
+      <div class="flex items-center gap-4 mb-2">
+        <div class="w-3 h-3 bg-evolv-primary rounded-full animate-pulse shadow-[0_0_10px_rgba(139,92,246,0.8)]"></div>
+        <h2 class="text-4xl font-bold text-white">Augmentation Bay</h2>
+      </div>
+      <p class="text-evolv-muted tracking-wide font-inter">Enhance somatic and cognitive parameters using active cybernetic enhancements.</p>
+    </div>
+    
+    <div class="glass-panel px-6 py-3 rounded-full flex items-center gap-4 glow-border-primary">
+      <span class="text-evolv-primary font-bold uppercase tracking-widest text-sm">NEURO-CREDITS</span>
+      <div class="w-px h-4 bg-white/20"></div>
+      <span class="text-white font-mono font-bold tracking-wider">{{ state.credits() }} CREDS</span>
+    </div>
+  </header>
+
+  <!-- Notification Overlay -->
+  <div *ngIf="installationSuccess()" class="mb-6 p-4 rounded-xl border border-green-500/30 bg-green-500/10 text-green-400 font-mono text-sm tracking-wide animate-pulse flex items-center gap-3">
+    <span class="w-2.5 h-2.5 rounded-full bg-green-500 animate-ping"></span>
+    INSTALLATION SUCCESSFUL: [{{ installationSuccess() }}] fully integrated into entity framework.
+  </div>
+
+  <!-- Main Grid -->
+  <div class="flex-1 grid grid-cols-12 gap-8 items-stretch">
+    
+    <!-- Left Section: Cyborg Wireframe Blueprint -->
+    <div class="col-span-12 lg:col-span-5 glass-panel p-6 rounded-3xl relative overflow-hidden flex flex-col items-center justify-center min-h-[400px]">
+      <div class="absolute inset-0 bg-gradient-to-b from-transparent to-evolv-primary/5 pointer-events-none"></div>
+      <h3 class="absolute top-6 left-6 font-semibold text-white/80 uppercase tracking-[0.2em] text-xs">Cyborg Chassis Blueprint</h3>
+      
+      <!-- Interactive SVG Cyborg Wireframe -->
+      <div class="relative w-72 h-80 blueprint-chassis filter drop-shadow-[0_0_15px_rgba(0,229,255,0.2)] mt-8">
+        <svg viewBox="0 0 100 120" class="w-full h-full text-white/10 stroke-1 stroke-evolv-secondary/30 fill-none">
+          <!-- Head -->
+          <circle cx="50" cy="20" r="12" class="stroke-white/10" />
+          <!-- Neck -->
+          <line x1="50" y1="32" x2="50" y2="40" class="stroke-white/10" />
+          <!-- Torso -->
+          <path d="M 35 40 L 65 40 L 60 80 L 40 80 Z" class="stroke-white/10" />
+          <!-- Arms -->
+          <line x1="35" y1="40" x2="25" y2="70" class="stroke-white/10" />
+          <line x1="65" y1="40" x2="75" y2="70" class="stroke-white/10" />
+          
+          <!-- Cybernetic Slot Node Connectors -->
+          <!-- Ocular Connection -->
+          <path d="M 50 18 L 15 18" class="stroke-dashed stroke-evolv-secondary/20" stroke-dasharray="2" />
+          <!-- Neural Connection -->
+          <path d="M 50 12 L 85 12" class="stroke-dashed stroke-evolv-primary/20" stroke-dasharray="2" />
+          <!-- Cardio Connection -->
+          <path d="M 50 55 L 15 55" class="stroke-dashed stroke-evolv-secondary/20" stroke-dasharray="2" />
+          <!-- Motor Connection -->
+          <path d="M 45 75 L 85 75" class="stroke-dashed stroke-yellow-400/20" stroke-dasharray="2" />
+        </svg>
+
+        <!-- Dynamic Overlay Points (Glowing nodes) -->
+        <!-- Ocular Node -->
+        <div class="absolute top-[13%] left-[10%] flex flex-col items-end pointer-events-none">
+          <div [ngClass]="state.hasImplant('threat_detector') ? 'bg-evolv-secondary shadow-[0_0_12px_rgba(0,229,255,0.8)]' : 'bg-white/20 animate-pulse'" class="w-3.5 h-3.5 rounded-full border border-evolv-secondary transition-all"></div>
+          <span class="text-[9px] uppercase font-mono tracking-widest text-evolv-secondary mt-1">Ocular Slot</span>
+        </div>
+
+        <!-- Neural Node -->
+        <div class="absolute top-[8%] right-[5%] flex flex-col items-start pointer-events-none">
+          <div [ngClass]="(state.hasImplant('cortex_link') || state.hasImplant('synaptic_accelerator')) ? 'bg-evolv-primary shadow-[0_0_12px_rgba(139,92,246,0.8)]' : 'bg-white/20 animate-pulse'" class="w-3.5 h-3.5 rounded-full border border-evolv-primary transition-all"></div>
+          <span class="text-[9px] uppercase font-mono tracking-widest text-evolv-primary mt-1">Neural Slot</span>
+        </div>
+
+        <!-- Cardio Node -->
+        <div class="absolute top-[44%] left-[10%] flex flex-col items-end pointer-events-none">
+          <div [ngClass]="state.hasImplant('nanite_matrix') ? 'bg-pink-500 shadow-[0_0_12px_rgba(236,72,153,0.8)]' : 'bg-white/20 animate-pulse'" class="w-3.5 h-3.5 rounded-full border border-pink-500 transition-all"></div>
+          <span class="text-[9px] uppercase font-mono tracking-widest text-pink-500 mt-1">Cardio Slot</span>
+        </div>
+
+        <!-- Motor Node -->
+        <div class="absolute top-[61%] right-[5%] flex flex-col items-start pointer-events-none">
+          <div [ngClass]="state.hasImplant('myo_fibers') ? 'bg-yellow-400 shadow-[0_0_12px_rgba(234,179,8,0.8)]' : 'bg-white/20 animate-pulse'" class="w-3.5 h-3.5 rounded-full border border-yellow-400 transition-all"></div>
+          <span class="text-[9px] uppercase font-mono tracking-widest text-yellow-400 mt-1">Motor Slot</span>
+        </div>
+      </div>
+      
+      <!-- Footer system status -->
+      <div class="absolute bottom-6 w-3/4 max-w-sm text-center">
+        <span class="text-[10px] text-evolv-muted uppercase font-mono tracking-[0.2em]">Somatic Core Synchronization: <span class="text-white font-bold">{{ state.implants().length * 20 }}%</span></span>
+      </div>
+    </div>
+
+    <!-- Right Section: Cybernetic Shop List -->
+    <div class="col-span-12 lg:col-span-7 flex flex-col gap-6">
+      
+      <!-- Filters -->
+      <div class="flex gap-2 border-b border-white/5 pb-4 overflow-x-auto">
+        <button *ngFor="let slot of ['All', 'Neural', 'Ocular', 'Cardio', 'Motor']"
+                (click)="selectedSlot.set($any(slot))"
+                (mouseenter)="playHoverSound()"
+                [ngClass]="selectedSlot() === slot ? 'text-white border-evolv-primary bg-evolv-primary/10 shadow-holographic-primary' : 'text-evolv-muted border-transparent hover:text-white hover:bg-white/5'"
+                class="px-4 py-2 rounded-xl border text-xs uppercase tracking-wider font-bold transition-all whitespace-nowrap cursor-pointer">
+          {{ slot }}
+        </button>
+      </div>
+
+      <!-- Implant Scroll List -->
+      <div class="flex-grow overflow-y-auto pr-2 max-h-[500px] flex flex-col gap-4">
+        <div *ngFor="let implant of filteredImplants()"
+             [ngClass]="state.hasImplant(implant.id) ? 'border-green-500/20 bg-green-500/5' : 'border-white/5 hover:border-evolv-primary/30 hover:bg-white/5'"
+             class="glass-panel p-5 rounded-2xl border transition-all flex flex-col md:flex-row justify-between items-start md:items-center gap-4 relative group">
+          
+          <div class="flex-1 flex gap-4">
+            <!-- Icon -->
+            <div [ngClass]="{
+              'border-evolv-primary/30 bg-evolv-primary/10 text-evolv-primary': implant.slot === 'Neural',
+              'border-evolv-secondary/30 bg-evolv-secondary/10 text-evolv-secondary': implant.slot === 'Ocular',
+              'border-pink-500/30 bg-pink-500/10 text-pink-500': implant.slot === 'Cardio',
+              'border-yellow-400/30 bg-yellow-400/10 text-yellow-400': implant.slot === 'Motor'
+            }" class="w-12 h-12 rounded-xl border flex items-center justify-center flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" [attr.d]="implant.icon" />
+              </svg>
+            </div>
+
+            <!-- Details -->
+            <div class="flex flex-col gap-1">
+              <div class="flex items-center gap-3">
+                <h4 class="font-bold text-white text-lg">{{ implant.name }}</h4>
+                <span [ngClass]="{
+                  'text-evolv-primary border-evolv-primary/30': implant.slot === 'Neural',
+                  'text-evolv-secondary border-evolv-secondary/30': implant.slot === 'Ocular',
+                  'text-pink-500 border-pink-500/30': implant.slot === 'Cardio',
+                  'text-yellow-400 border-yellow-400/30': implant.slot === 'Motor'
+                }" class="text-[9px] uppercase font-mono tracking-widest px-2 py-0.5 rounded-full border">
+                  {{ implant.slot }}
+                </span>
+              </div>
+              <p class="text-evolv-muted text-xs leading-relaxed max-w-lg font-inter">{{ implant.description }}</p>
+              
+              <!-- Perk Box -->
+              <div class="mt-2 text-xs font-mono font-bold text-green-400 flex items-center gap-2">
+                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                Active Perk: {{ implant.perkText }}
+              </div>
+            </div>
+          </div>
+
+          <!-- Purchase Panel -->
+          <div class="flex flex-col items-stretch md:items-end gap-2 w-full md:w-auto">
+            <!-- Price Display -->
+            <div *ngIf="!state.hasImplant(implant.id)" class="text-right font-mono text-sm text-evolv-muted mb-1">
+              Cost: <span class="text-white font-bold">{{ implant.cost }}</span> Creds
+            </div>
+
+            <!-- Install Button -->
+            <button *ngIf="!state.hasImplant(implant.id)"
+                    (click)="install(implant)"
+                    (mouseenter)="playHoverSound()"
+                    [disabled]="state.credits() < implant.cost"
+                    [ngClass]="state.credits() >= implant.cost ? 'bg-evolv-primary/20 text-evolv-primary border-evolv-primary/50 hover:bg-evolv-primary hover:text-white' : 'border-red-500/30 text-red-500/60 bg-red-500/5 cursor-not-allowed'"
+                    class="py-2.5 px-6 rounded-xl border text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+              {{ state.credits() >= implant.cost ? '[ Install Upgrade ]' : '[ Credits Low ]' }}
+            </button>
+
+            <!-- Already Active Tuning Panel -->
+            <div *ngIf="state.hasImplant(implant.id)" class="flex flex-col items-stretch md:items-end gap-2 w-full md:w-auto">
+              <div class="border border-green-500/40 bg-green-500/10 text-green-400 py-1.5 px-4 rounded-xl text-center text-xs font-mono font-bold tracking-widest flex items-center gap-2 justify-center">
+                <svg class="w-4.5 h-4.5 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                INTEGRATED
+              </div>
+              
+              <!-- Recalibrator buttons -->
+              <div class="flex gap-1 border border-white/10 bg-black/40 p-1 rounded-xl">
+                <button *ngFor="let m of ['underclock', 'normal', 'overclock']"
+                        (click)="setOverclock(implant.id, $any(m))"
+                        [ngClass]="{
+                          'bg-[#00E5FF]/20 text-[#00E5FF] border-[#00E5FF]/30': m === 'underclock' && getOverclockState(implant.id) === m,
+                          'bg-white/10 text-white/90 border-white/20': m === 'normal' && getOverclockState(implant.id) === m,
+                          'bg-red-500/20 text-red-500 border-red-500/30': m === 'overclock' && getOverclockState(implant.id) === m,
+                          'text-white/40 hover:text-white/80 border-transparent': getOverclockState(implant.id) !== m
+                        }"
+                        class="px-2.5 py-1 border rounded text-[9px] font-mono uppercase tracking-wider transition-all cursor-pointer">
+                  {{ m }}
+                </button>
+              </div>
+              
+              <!-- Calibration readout -->
+              <div class="text-[9px] font-mono text-evolv-muted text-right max-w-[170px] leading-snug">
+                <span *ngIf="getOverclockState(implant.id) === 'overclock'" class="text-red-400 font-bold block animate-pulse">
+                  OVERCLOCKED: Max mult (+45%), -6s Hack limit.
+                </span>
+                <span *ngIf="getOverclockState(implant.id) === 'underclock'" class="text-[#00E5FF] font-bold block">
+                  UNDERCLOCKED: Min mult (+10%), +6s Hack assist.
+                </span>
+                <span *ngIf="getOverclockState(implant.id) === 'normal'" class="block">
+                  NORMAL: Standard multipliers.
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+        <div *ngIf="filteredImplants().length === 0" class="text-center text-evolv-muted py-12 font-inter border border-dashed border-white/10 rounded-2xl glass-panel">
+          No augmentations found matching category criteria.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>

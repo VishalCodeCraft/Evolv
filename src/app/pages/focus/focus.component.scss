@@ -1,0 +1,51 @@
+/* Focus Component Styles */
+svg circle {
+  transition: stroke-dashoffset 0.3s linear;
+}
+
+.text-shadow-green {
+  text-shadow: 0 0 10px rgba(0, 255, 102, 0.6);
+}
+
+/* Custom Cyberpunk Range Slider Thumb Styles */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  outline: none;
+  height: 8px;
+  
+  &::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    background: #00E5FF;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.8);
+    cursor: pointer;
+    transition: transform 0.1s;
+    
+    &:hover {
+      transform: scale(1.2);
+    }
+  }
+
+  &::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    background: #00E5FF;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.8);
+    cursor: pointer;
+    transition: transform 0.1s;
+    
+    &:hover {
+      transform: scale(1.2);
+    }
+  }
+}

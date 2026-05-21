@@ -1,0 +1,56 @@
+/* Terminal Console Styles */
+.scanline {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.4) 50%
+  );
+  background-size: 100% 4px;
+  animation: flicker 0.15s infinite;
+}
+
+@keyframes flicker {
+  0% { opacity: 0.27861; }
+  5% { opacity: 0.34769; }
+  10% { opacity: 0.23604; }
+  15% { opacity: 0.30626; }
+  20% { opacity: 0.28812; }
+  25% { opacity: 0.38072; }
+  30% { opacity: 0.22293; }
+  35% { opacity: 0.36075; }
+  40% { opacity: 0.26084; }
+  45% { opacity: 0.39537; }
+  50% { opacity: 0.28292; }
+  55% { opacity: 0.35485; }
+  60% { opacity: 0.24683; }
+  65% { opacity: 0.32049; }
+  70% { opacity: 0.29871; }
+  75% { opacity: 0.37021; }
+  80% { opacity: 0.21094; }
+  85% { opacity: 0.34567; }
+  90% { opacity: 0.25203; }
+  95% { opacity: 0.38924; }
+  100% { opacity: 0.27861; }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hacker-console {
+  font-family: 'Share Tech Mono', monospace !important;
+  color: #00FF66;
+  text-shadow: 0 0 6px rgba(0, 255, 102, 0.4);
+  
+  input, button, span, div {
+    font-family: 'Share Tech Mono', monospace !important;
+  }
+  
+  input::placeholder {
+    color: rgba(0, 255, 102, 0.3);
+    text-shadow: none;
+  }
+}
